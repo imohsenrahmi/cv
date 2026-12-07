@@ -1,0 +1,3345 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101a2b" />
+    <meta
+      name="description"
+      content="رزومه حرفه‌ای محسن رحمی، مهندس نرم‌افزار، توسعه‌دهنده فول‌استک، تحلیلگر سیستم و لید تیم توسعه"
+    />
+    <title>محسن رحمی | Software Engineer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* =====================================================
+       DESIGN SYSTEM
+    ===================================================== */
+
+      :root {
+        --navy-950: #0b1422;
+        --navy-900: #101c2e;
+        --navy-800: #17283e;
+        --navy-700: #233a53;
+
+        --teal-700: #087f75;
+        --teal-600: #0d9b8d;
+        --teal-500: #18b6a4;
+        --teal-100: #e5f7f4;
+        --teal-050: #f2fbf9;
+
+        --blue-100: #eaf1f8;
+        --blue-200: #dce7f1;
+
+        --ink: #172538;
+        --text: #43536a;
+        --muted: #78879a;
+        --line: #e7edf2;
+        --surface: #ffffff;
+        --surface-2: #f7f9fc;
+        --canvas: #edf1f5;
+
+        --gold: #d8b477;
+
+        --radius-sm: 9px;
+        --radius-md: 14px;
+        --radius-lg: 20px;
+
+        --shadow:
+          0 25px 70px rgba(17, 31, 49, 0.1), 0 3px 12px rgba(17, 31, 49, 0.04);
+
+        --font-fa: "Vazirmatn", sans-serif;
+        --font-en: "Inter", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: var(--font-fa);
+        font-size: 13px;
+        line-height: 1.9;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body.en {
+        direction: ltr;
+        font-family: var(--font-en);
+        font-size: 12px;
+        line-height: 1.8;
+      }
+
+      button,
+      input {
+        font: inherit;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: var(--teal-700);
+      }
+
+      ::selection {
+        background: rgba(24, 182, 164, 0.2);
+        color: var(--navy-950);
+      }
+
+      /* =====================================================
+       LANGUAGE VISIBILITY
+    ===================================================== */
+
+      .fa-block,
+      .en-block {
+        display: none;
+      }
+
+      body.fa .fa-block {
+        display: block;
+      }
+
+      body.en .en-block {
+        display: block;
+      }
+
+      .fa-inline,
+      .en-inline {
+        display: none;
+      }
+
+      body.fa .fa-inline {
+        display: inline;
+      }
+
+      body.en .en-inline {
+        display: inline;
+      }
+
+      /* =====================================================
+       TOOLBAR
+    ===================================================== */
+
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 9px;
+        padding: 11px 16px;
+        background: rgba(11, 20, 34, 0.94);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .toolbar-brand {
+        color: rgba(255, 255, 255, 0.55);
+        font-family: var(--font-en);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 1.7px;
+        margin-right: 12px;
+        margin-left: 12px;
+      }
+
+      .tool-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        min-height: 35px;
+        padding: 7px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.88);
+        cursor: pointer;
+        font-size: 11px;
+        font-weight: 700;
+        transition:
+          background 0.2s ease,
+          border-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .tool-btn:hover {
+        background: rgba(255, 255, 255, 0.13);
+        transform: translateY(-1px);
+      }
+
+      .tool-btn.active {
+        background: var(--teal-600);
+        border-color: var(--teal-600);
+        color: white;
+      }
+
+      .tool-btn.primary {
+        color: var(--navy-950);
+        background: white;
+        border-color: white;
+      }
+
+      .tool-btn.primary:hover {
+        background: #eaf8f6;
+        border-color: #eaf8f6;
+      }
+
+      /* =====================================================
+       PAGE
+    ===================================================== */
+
+      .resume {
+        position: relative;
+        width: min(1120px, calc(100% - 44px));
+        margin: 34px auto 50px;
+        overflow: hidden;
+        background: var(--surface);
+        border: 1px solid rgba(21, 40, 62, 0.05);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+      }
+
+      /* =====================================================
+       HERO
+    ===================================================== */
+
+      .hero {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        padding: 48px 58px 35px;
+        background:
+          radial-gradient(
+            circle at 88% 12%,
+            rgba(24, 182, 164, 0.16),
+            transparent 28%
+          ),
+          radial-gradient(
+            circle at 8% 100%,
+            rgba(67, 117, 166, 0.18),
+            transparent 34%
+          ),
+          linear-gradient(
+            125deg,
+            var(--navy-950) 0%,
+            var(--navy-900) 54%,
+            #18364a 100%
+          );
+        color: white;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 430px;
+        height: 430px;
+        top: -290px;
+        left: -100px;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 36px rgba(255, 255, 255, 0.025),
+          0 0 0 74px rgba(255, 255, 255, 0.018),
+          0 0 0 112px rgba(255, 255, 255, 0.012);
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 340px;
+        height: 340px;
+        right: 40%;
+        bottom: -290px;
+        border-radius: 50%;
+        background: rgba(24, 182, 164, 0.14);
+        filter: blur(50px);
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero-topline {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #8eddd3;
+        font-family: var(--font-en);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 2.4px;
+        text-transform: uppercase;
+        margin-bottom: 17px;
+      }
+
+      .hero-topline::before {
+        content: "";
+        width: 31px;
+        height: 2px;
+        background: var(--teal-500);
+        border-radius: 2px;
+      }
+
+      .hero-main {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 30px;
+      }
+
+      .hero-name {
+        margin: 0;
+        color: white;
+        font-size: clamp(36px, 5vw, 52px);
+        font-weight: 900;
+        letter-spacing: -0.8px;
+        line-height: 1.4;
+      }
+
+      body.en .hero-name {
+        font-family: var(--font-en);
+        font-size: clamp(38px, 5vw, 52px);
+        letter-spacing: -2.4px;
+        line-height: 1.2;
+      }
+
+      .hero-role {
+        margin-top: 9px;
+        color: #c3d1de;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      body.en .hero-role {
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .hero-role .separator {
+        color: var(--teal-500);
+        margin: 0 5px;
+      }
+
+      .hero-status {
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        margin-top: 13px;
+        padding: 9px 13px;
+        border: 1px solid rgba(142, 221, 211, 0.26);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.045);
+        color: #b7ece5;
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 800;
+        letter-spacing: 1.1px;
+        white-space: nowrap;
+      }
+
+      .status-dot {
+        width: 7px;
+        height: 7px;
+        background: var(--teal-500);
+        border-radius: 50%;
+        box-shadow: 0 0 0 4px rgba(24, 182, 164, 0.14);
+      }
+
+      .hero-summary {
+        max-width: 810px;
+        margin-top: 23px;
+        color: #bdcbd8;
+        font-size: 12.5px;
+        line-height: 2.25;
+        text-align: justify;
+      }
+
+      body.en .hero-summary {
+        line-height: 1.95;
+        text-align: left;
+      }
+
+      .hero-summary strong {
+        color: white;
+        font-weight: 800;
+      }
+
+      .hero-keywords {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 21px;
+      }
+
+      .hero-keyword {
+        padding: 5px 11px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.055);
+        color: #d4e4ed;
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+        direction: ltr;
+      }
+
+      .hero-keyword.featured {
+        border-color: rgba(24, 182, 164, 0.48);
+        background: rgba(24, 182, 164, 0.12);
+        color: #9de8de;
+      }
+
+      /* =====================================================
+       HIGHLIGHT METRICS
+    ===================================================== */
+
+      .impact-strip {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        padding: 0 58px;
+        margin-top: -1px;
+        background: var(--navy-900);
+      }
+
+      .impact-item {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 78px;
+        padding: 13px 15px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.035);
+      }
+
+      .impact-item:first-child {
+        border-radius: 0 0 0 10px;
+      }
+
+      .impact-item:last-child {
+        border-radius: 0 0 10px 0;
+      }
+
+      .impact-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 37px;
+        height: 37px;
+        border: 1px solid rgba(24, 182, 164, 0.28);
+        border-radius: 10px;
+        background: rgba(24, 182, 164, 0.11);
+        color: #8fe2d8;
+        font-family: var(--font-en);
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      .impact-copy strong {
+        display: block;
+        color: white;
+        font-family: var(--font-en);
+        font-size: 20px;
+        font-weight: 900;
+        line-height: 1.25;
+        letter-spacing: -0.5px;
+      }
+
+      .impact-copy span {
+        display: block;
+        color: #a9bac9;
+        font-size: 10px;
+        font-weight: 500;
+        margin-top: 3px;
+      }
+
+      /* =====================================================
+       CONTACT BAR
+    ===================================================== */
+
+      .contact-bar {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 11px 23px;
+        padding: 16px 58px;
+        background: #f8fafc;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .contact-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+        color: #576a80;
+        font-family: var(--font-en);
+        font-size: 10px;
+        font-weight: 600;
+        direction: ltr;
+      }
+
+      .contact-item a {
+        overflow-wrap: anywhere;
+      }
+
+      .contact-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 25px;
+        height: 25px;
+        border-radius: 7px;
+        background: var(--teal-100);
+        color: var(--teal-700);
+        font-size: 11px;
+        font-weight: 800;
+      }
+
+      /* =====================================================
+       MAIN LAYOUT
+    ===================================================== */
+
+      .content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 284px;
+        gap: 36px;
+        padding: 38px 58px 45px;
+      }
+
+      .main-column,
+      .side-column {
+        min-width: 0;
+      }
+
+      /* =====================================================
+       SECTION HEADINGS
+    ===================================================== */
+
+      .section {
+        margin-bottom: 35px;
+      }
+
+      .section:last-child {
+        margin-bottom: 0;
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        margin: 0 0 19px;
+        color: var(--navy-900);
+        font-size: 16px;
+        font-weight: 900;
+        line-height: 1.6;
+      }
+
+      body.en .section-heading {
+        font-family: var(--font-en);
+        font-size: 14px;
+      }
+
+      .section-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 27px;
+        height: 27px;
+        border-radius: 8px;
+        background: var(--teal-100);
+        color: var(--teal-700);
+        font-family: var(--font-en);
+        font-size: 10px;
+        font-weight: 900;
+      }
+
+      .section-heading::after {
+        content: "";
+        height: 1px;
+        flex: 1;
+        margin-right: 2px;
+        background: var(--line);
+      }
+
+      body.en .section-heading::after {
+        margin-left: 2px;
+        margin-right: 0;
+      }
+
+      .section-subtitle {
+        color: var(--muted);
+        font-size: 10px;
+        font-weight: 500;
+        margin-top: -13px;
+        margin-bottom: 18px;
+      }
+
+      /* =====================================================
+       PROFILE
+    ===================================================== */
+
+      .profile-card {
+        position: relative;
+        padding: 17px 19px;
+        border: 1px solid #e1efed;
+        border-right: 3px solid var(--teal-600);
+        border-radius: var(--radius-md);
+        background: linear-gradient(120deg, #f8fcfb, #ffffff);
+      }
+
+      body.en .profile-card {
+        border-right: 1px solid #e1efed;
+        border-left: 3px solid var(--teal-600);
+      }
+
+      .profile-text {
+        margin: 0;
+        color: #53647a;
+        font-size: 11.5px;
+        line-height: 2.15;
+        text-align: justify;
+      }
+
+      body.en .profile-text {
+        line-height: 1.95;
+        text-align: left;
+      }
+
+      .profile-text strong {
+        color: var(--navy-800);
+        font-weight: 800;
+      }
+
+      /* =====================================================
+       EXPERIENCE TIMELINE
+    ===================================================== */
+
+      .experience-list {
+        position: relative;
+      }
+
+      .experience {
+        position: relative;
+        margin-bottom: 27px;
+        padding-right: 22px;
+        border-right: 1px solid #dfe8ee;
+      }
+
+      body.en .experience {
+        padding-right: 0;
+        padding-left: 22px;
+        border-right: 0;
+        border-left: 1px solid #dfe8ee;
+      }
+
+      .experience:last-child {
+        margin-bottom: 0;
+      }
+
+      .experience::before {
+        content: "";
+        position: absolute;
+        top: 7px;
+        right: -5px;
+        width: 9px;
+        height: 9px;
+        border: 2px solid white;
+        border-radius: 50%;
+        background: var(--teal-600);
+        box-shadow: 0 0 0 1px var(--teal-600);
+      }
+
+      body.en .experience::before {
+        right: auto;
+        left: -5px;
+      }
+
+      .experience.primary-experience::before {
+        width: 11px;
+        height: 11px;
+        right: -6px;
+        top: 6px;
+        background: var(--gold);
+        box-shadow: 0 0 0 1px var(--gold);
+      }
+
+      body.en .experience.primary-experience::before {
+        right: auto;
+        left: -6px;
+      }
+
+      .experience-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+
+      .company-name {
+        margin: 0;
+        color: var(--navy-900);
+        font-size: 15px;
+        font-weight: 900;
+        line-height: 1.65;
+      }
+
+      body.en .company-name {
+        font-family: var(--font-en);
+        font-size: 14px;
+        font-weight: 800;
+      }
+
+      .job-title {
+        margin-top: 2px;
+        color: var(--teal-700);
+        font-size: 10.5px;
+        font-weight: 800;
+      }
+
+      body.en .job-title {
+        font-family: var(--font-en);
+        font-size: 10px;
+      }
+
+      .date {
+        flex-shrink: 0;
+        padding: 5px 9px;
+        border: 1px solid #e4eaf0;
+        border-radius: 6px;
+        background: #f7f9fb;
+        color: #65768a;
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 800;
+        direction: ltr;
+        white-space: nowrap;
+      }
+
+      .experience-description {
+        margin: 9px 0 0;
+        color: #5a6a7e;
+        font-size: 11px;
+        line-height: 2;
+      }
+
+      .experience ul {
+        padding: 0 16px 0 0;
+        margin: 9px 0 0;
+        color: #526379;
+      }
+
+      body.en .experience ul {
+        padding: 0 0 0 16px;
+      }
+
+      .experience li {
+        padding-right: 2px;
+        margin-bottom: 5px;
+        font-size: 10.7px;
+        line-height: 1.95;
+      }
+
+      body.en .experience li {
+        padding-right: 0;
+        font-size: 10px;
+        line-height: 1.85;
+      }
+
+      .experience li::marker {
+        color: var(--teal-600);
+        font-size: 10px;
+      }
+
+      .experience li strong {
+        color: var(--navy-800);
+        font-weight: 800;
+      }
+
+      /* =====================================================
+       LEADERSHIP FEATURE
+    ===================================================== */
+
+      .leadership-feature {
+        position: relative;
+        overflow: hidden;
+        margin: 13px 0 14px;
+        padding: 17px 18px 16px;
+        border: 1px solid rgba(24, 182, 164, 0.18);
+        border-radius: 13px;
+        background:
+          radial-gradient(
+            circle at 95% 0%,
+            rgba(24, 182, 164, 0.15),
+            transparent 35%
+          ),
+          linear-gradient(125deg, #10243a, #193c50);
+        color: white;
+      }
+
+      .leadership-feature::after {
+        content: "LEADERSHIP";
+        position: absolute;
+        left: 10px;
+        bottom: -14px;
+        color: rgba(255, 255, 255, 0.045);
+        font-family: var(--font-en);
+        font-size: 40px;
+        font-weight: 900;
+        letter-spacing: 1px;
+        pointer-events: none;
+      }
+
+      body.en .leadership-feature::after {
+        left: auto;
+        right: 10px;
+      }
+
+      .leadership-top {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 7px;
+      }
+
+      .leadership-eyebrow {
+        color: #8fe4d9;
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 900;
+        letter-spacing: 1.5px;
+      }
+
+      .leadership-mark {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 8px;
+        border: 1px solid rgba(143, 228, 217, 0.24);
+        border-radius: 5px;
+        background: rgba(143, 228, 217, 0.08);
+        color: #b5eee7;
+        font-family: var(--font-en);
+        font-size: 8px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .leadership-feature h3 {
+        position: relative;
+        z-index: 1;
+        margin: 0 0 6px;
+        color: white;
+        font-size: 13px;
+        font-weight: 900;
+      }
+
+      body.en .leadership-feature h3 {
+        font-family: var(--font-en);
+        font-size: 12px;
+      }
+
+      .leadership-feature p {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        color: #c4d5e0;
+        font-size: 10.5px;
+        line-height: 1.95;
+      }
+
+      body.en .leadership-feature p {
+        font-size: 9.5px;
+        line-height: 1.8;
+      }
+
+      /* =====================================================
+       ACHIEVEMENT BOX
+    ===================================================== */
+
+      .achievement-box {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 12px;
+        padding: 11px 13px;
+        border: 1px solid #cfece6;
+        border-radius: 9px;
+        background: #f0faf7;
+        color: #426d68;
+        font-size: 10.5px;
+        line-height: 1.9;
+      }
+
+      body.en .achievement-box {
+        font-size: 9.5px;
+        line-height: 1.8;
+      }
+
+      .achievement-symbol {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+        margin-top: 1px;
+        border-radius: 7px;
+        background: #d9f3ed;
+        color: var(--teal-700);
+        font-family: var(--font-en);
+        font-size: 11px;
+        font-weight: 900;
+      }
+
+      .achievement-box strong {
+        color: #176f65;
+        font-weight: 900;
+      }
+
+      /* =====================================================
+       TECHNOLOGY TAGS
+    ===================================================== */
+
+      .tech-block {
+        margin-top: 13px;
+        padding-top: 11px;
+        border-top: 1px solid #edf1f4;
+      }
+
+      .tech-label {
+        margin-bottom: 8px;
+        color: #718196;
+        font-size: 9px;
+        font-weight: 800;
+        letter-spacing: 0.2px;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        padding: 4px 9px;
+        border: 1px solid #e3eaf0;
+        border-radius: 6px;
+        background: #f8fafc;
+        color: #53657b;
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 700;
+        line-height: 1.5;
+        direction: ltr;
+      }
+
+      .chip.primary {
+        border-color: #bfe7df;
+        background: #edf9f6;
+        color: #08786d;
+      }
+
+      .chip.dark {
+        border-color: #d2deea;
+        background: #edf3f8;
+        color: #29445f;
+      }
+
+      /* =====================================================
+       SKILLS — PROMINENT
+    ===================================================== */
+
+      .skills-intro {
+        color: #76869a;
+        font-size: 10px;
+        margin: -10px 0 16px;
+      }
+
+      .core-skills {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+        margin-bottom: 20px;
+      }
+
+      .core-skill {
+        position: relative;
+        min-height: 83px;
+        overflow: hidden;
+        padding: 12px 13px;
+        border: 1px solid #e3eaf0;
+        border-radius: 11px;
+        background: linear-gradient(135deg, #ffffff, #f8fafc);
+      }
+
+      .core-skill::after {
+        content: "";
+        position: absolute;
+        width: 48px;
+        height: 48px;
+        right: -24px;
+        bottom: -25px;
+        border-radius: 50%;
+        background: rgba(24, 182, 164, 0.07);
+      }
+
+      body.en .core-skill::after {
+        right: auto;
+        left: -24px;
+      }
+
+      .core-skill-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+      }
+
+      .core-skill-name {
+        color: var(--navy-800);
+        font-family: var(--font-en);
+        font-size: 11px;
+        font-weight: 900;
+        direction: ltr;
+      }
+
+      .level-badge {
+        flex-shrink: 0;
+        padding: 3px 6px;
+        border-radius: 5px;
+        background: var(--teal-100);
+        color: var(--teal-700);
+        font-size: 8px;
+        font-weight: 900;
+      }
+
+      .core-skill-description {
+        margin-top: 8px;
+        color: #8290a1;
+        font-size: 9px;
+        line-height: 1.7;
+      }
+
+      .skill-category {
+        margin-top: 17px;
+      }
+
+      .skill-category-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 9px;
+        color: var(--navy-800);
+        font-size: 11px;
+        font-weight: 900;
+      }
+
+      body.en .skill-category-title {
+        font-family: var(--font-en);
+        font-size: 10px;
+      }
+
+      .skill-category-title::before {
+        content: "";
+        width: 3px;
+        height: 13px;
+        border-radius: 3px;
+        background: var(--teal-600);
+      }
+
+      .skill-list {
+        overflow: hidden;
+        border: 1px solid #e8edf2;
+        border-radius: 9px;
+        background: white;
+      }
+
+      .skill-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-height: 33px;
+        padding: 6px 11px;
+        border-bottom: 1px solid #edf1f4;
+      }
+
+      .skill-row:last-child {
+        border-bottom: 0;
+      }
+
+      .skill-name {
+        color: #46596f;
+        font-family: var(--font-en);
+        font-size: 9.5px;
+        font-weight: 700;
+        direction: ltr;
+      }
+
+      .skill-level {
+        color: var(--teal-700);
+        font-size: 9px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .skill-level.intermediate {
+        color: #657b93;
+      }
+
+      .skill-level.familiar {
+        color: #8c7892;
+      }
+
+      /* =====================================================
+       AI SKILLS
+    ===================================================== */
+
+      .ai-card {
+        padding: 17px;
+        border: 1px solid #e0e8f0;
+        border-radius: 13px;
+        background:
+          radial-gradient(
+            circle at 100% 0%,
+            rgba(24, 182, 164, 0.08),
+            transparent 40%
+          ),
+          #f8fafc;
+      }
+
+      .ai-card-heading {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 9px;
+      }
+
+      .ai-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 33px;
+        height: 33px;
+        flex-shrink: 0;
+        border-radius: 9px;
+        background: var(--navy-900);
+        color: #92e4d9;
+        font-family: var(--font-en);
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      .ai-card-heading h3 {
+        margin: 0;
+        color: var(--navy-800);
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      body.en .ai-card-heading h3 {
+        font-family: var(--font-en);
+        font-size: 11px;
+      }
+
+      .ai-card p {
+        margin: 0 0 11px;
+        color: #607087;
+        font-size: 10px;
+        line-height: 1.9;
+      }
+
+      .ai-subtitle {
+        margin: 12px 0 7px;
+        color: #74849a;
+        font-size: 9px;
+        font-weight: 900;
+      }
+
+      /* =====================================================
+       SIDEBAR
+    ===================================================== */
+
+      .side-column {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+      }
+
+      .side-card {
+        padding: 17px;
+        border: 1px solid #e5ebf0;
+        border-radius: 12px;
+        background: white;
+      }
+
+      .side-card.dark {
+        border-color: var(--navy-900);
+        background:
+          radial-gradient(
+            circle at 100% 0%,
+            rgba(24, 182, 164, 0.13),
+            transparent 42%
+          ),
+          var(--navy-900);
+        color: white;
+      }
+
+      .side-card.accent {
+        border-color: #ccece6;
+        background: linear-gradient(145deg, #f0faf7, #ffffff);
+      }
+
+      .side-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 13px;
+        color: var(--navy-900);
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      body.en .side-title {
+        font-family: var(--font-en);
+        font-size: 11px;
+      }
+
+      .side-title::before {
+        content: "";
+        width: 3px;
+        height: 15px;
+        border-radius: 4px;
+        background: var(--teal-600);
+      }
+
+      .side-card.dark .side-title {
+        color: white;
+      }
+
+      .side-card.dark .side-title::before {
+        background: var(--teal-500);
+      }
+
+      .education-degree {
+        color: var(--navy-800);
+        font-size: 11px;
+        font-weight: 900;
+        line-height: 1.8;
+      }
+
+      .education-school {
+        margin-top: 4px;
+        color: #718197;
+        font-size: 10px;
+        line-height: 1.8;
+      }
+
+      .education-date {
+        display: inline-flex;
+        margin-top: 9px;
+        padding: 4px 8px;
+        border-radius: 5px;
+        background: var(--teal-100);
+        color: var(--teal-700);
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 800;
+        direction: ltr;
+      }
+
+      .language-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: #d5e0e9;
+        font-size: 10px;
+      }
+
+      .language-row:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .language-row span:last-child {
+        color: #8ee1d6;
+        font-size: 9px;
+        font-weight: 800;
+        text-align: left;
+      }
+
+      .side-card p {
+        margin: 0;
+        color: #718197;
+        font-size: 10px;
+        line-height: 1.95;
+      }
+
+      .side-card.dark p {
+        color: #bdcbd8;
+      }
+
+      .github-link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 12px;
+        padding: 9px 10px;
+        border: 1px solid #e2eaf0;
+        border-radius: 7px;
+        background: #f7f9fb;
+        color: var(--navy-800);
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 800;
+        direction: ltr;
+        overflow-wrap: anywhere;
+      }
+
+      .github-link:hover {
+        border-color: #b6dfd8;
+        background: var(--teal-050);
+      }
+
+      .competency-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .competency {
+        padding: 5px 8px;
+        border: 1px solid #dce8ed;
+        border-radius: 6px;
+        background: #f7fafb;
+        color: #435a70;
+        font-family: var(--font-en);
+        font-size: 8.5px;
+        font-weight: 700;
+        direction: ltr;
+      }
+
+      .competency.strong {
+        border-color: #c0e8e1;
+        background: #eaf8f5;
+        color: #087b70;
+      }
+
+      .side-note {
+        color: #8795a5;
+        font-size: 9px;
+        line-height: 1.8;
+      }
+
+      /* =====================================================
+       FOOTER
+    ===================================================== */
+
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 15px 58px;
+        border-top: 1px solid var(--line);
+        background: #f8fafc;
+        color: #8a97a6;
+        font-family: var(--font-en);
+        font-size: 9px;
+      }
+
+      .footer strong {
+        color: #52647a;
+        font-weight: 800;
+      }
+
+      .footer-mark {
+        color: var(--teal-700);
+        font-weight: 800;
+        letter-spacing: 0.8px;
+      }
+
+      /* =====================================================
+       EDIT MODE
+    ===================================================== */
+
+      [contenteditable="true"] {
+        outline: 1px dashed rgba(13, 155, 141, 0.55);
+        outline-offset: 3px;
+        border-radius: 3px;
+      }
+
+      .editing-hint {
+        display: none;
+        padding: 8px 14px;
+        background: #fff7e8;
+        color: #896322;
+        border-bottom: 1px solid #f1dfba;
+        text-align: center;
+        font-size: 10px;
+        font-weight: 700;
+      }
+
+      body.editing .editing-hint {
+        display: block;
+      }
+
+      /* =====================================================
+       RESPONSIVE
+    ===================================================== */
+
+      @media (max-width: 900px) {
+        .resume {
+          width: min(100% - 24px, 760px);
+          margin-top: 18px;
+        }
+
+        .hero {
+          padding: 38px 36px 29px;
+        }
+
+        .impact-strip {
+          padding: 0 36px;
+        }
+
+        .contact-bar {
+          padding: 15px 36px;
+        }
+
+        .content {
+          grid-template-columns: minmax(0, 1fr) 245px;
+          gap: 23px;
+          padding: 30px 36px 38px;
+        }
+
+        .footer {
+          padding: 14px 36px;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .toolbar {
+          gap: 6px;
+          padding: 9px;
+        }
+
+        .toolbar-brand {
+          display: none;
+        }
+
+        .tool-btn {
+          min-height: 33px;
+          padding: 6px 10px;
+          font-size: 10px;
+        }
+
+        .resume {
+          width: calc(100% - 14px);
+          margin: 8px auto 18px;
+          border-radius: 13px;
+        }
+
+        .hero {
+          padding: 30px 23px 26px;
+        }
+
+        .hero-main {
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        .hero-name {
+          font-size: 37px;
+        }
+
+        .hero-status {
+          margin-top: 0;
+        }
+
+        .hero-summary {
+          font-size: 11.5px;
+        }
+
+        .impact-strip {
+          padding: 0 12px 12px;
+          grid-template-columns: 1fr;
+          gap: 7px;
+        }
+
+        .impact-item {
+          min-height: 58px;
+          padding: 9px 12px;
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          border-radius: 8px !important;
+        }
+
+        .impact-copy strong {
+          font-size: 17px;
+        }
+
+        .contact-bar {
+          padding: 14px 21px;
+          gap: 10px 15px;
+        }
+
+        .contact-item {
+          font-size: 9px;
+        }
+
+        .content {
+          grid-template-columns: 1fr;
+          padding: 26px 22px 30px;
+          gap: 5px;
+        }
+
+        .side-column {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          align-items: start;
+          gap: 9px;
+        }
+
+        .side-card {
+          padding: 13px;
+        }
+
+        .footer {
+          padding: 13px 22px;
+        }
+      }
+
+      @media (max-width: 430px) {
+        .hero-name {
+          font-size: 32px;
+        }
+
+        body.en .hero-name {
+          font-size: 35px;
+        }
+
+        .hero-role {
+          font-size: 13px;
+        }
+
+        .core-skills {
+          grid-template-columns: 1fr;
+        }
+
+        .side-column {
+          grid-template-columns: 1fr;
+        }
+
+        .experience-header {
+          flex-direction: column;
+          gap: 5px;
+        }
+
+        .footer {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+
+      /* =====================================================
+       PRINT / A4
+    ===================================================== */
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      @media print {
+        html,
+        body {
+          width: 210mm;
+          min-height: 297mm;
+          margin: 0 !important;
+          padding: 0 !important;
+          background: white !important;
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+
+        body {
+          font-size: 9pt;
+        }
+
+        .toolbar,
+        .editing-hint {
+          display: none !important;
+        }
+
+        .resume {
+          width: 210mm;
+          max-width: none;
+          margin: 0;
+          overflow: visible;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        .hero {
+          padding: 10mm 13mm 7mm;
+          break-inside: avoid;
+        }
+
+        .hero-name {
+          font-size: 29pt;
+        }
+
+        .hero-summary {
+          font-size: 8.5pt;
+          line-height: 1.85;
+        }
+
+        .impact-strip {
+          padding: 0 13mm;
+          gap: 2mm;
+          break-inside: avoid;
+        }
+
+        .impact-item {
+          min-height: 17mm;
+          padding: 2mm 3mm;
+        }
+
+        .impact-copy strong {
+          font-size: 15pt;
+        }
+
+        .contact-bar {
+          padding: 3mm 13mm;
+          gap: 2mm 5mm;
+        }
+
+        .contact-item {
+          font-size: 7.5pt;
+        }
+
+        .content {
+          grid-template-columns: minmax(0, 1fr) 54mm;
+          gap: 7mm;
+          padding: 7mm 13mm 8mm;
+        }
+
+        .section {
+          margin-bottom: 6mm;
+        }
+
+        .section-heading {
+          margin-bottom: 3mm;
+          font-size: 10.5pt;
+        }
+
+        .profile-card {
+          padding: 3mm 4mm;
+        }
+
+        .profile-text {
+          font-size: 8pt;
+          line-height: 1.8;
+        }
+
+        .experience {
+          margin-bottom: 4mm;
+          padding-right: 4mm;
+        }
+
+        body.en .experience {
+          padding-left: 4mm;
+          padding-right: 0;
+        }
+
+        .company-name {
+          font-size: 10pt;
+        }
+
+        .job-title {
+          font-size: 7.5pt;
+        }
+
+        .experience li {
+          margin-bottom: 1mm;
+          font-size: 7.5pt;
+          line-height: 1.65;
+        }
+
+        .experience-description {
+          font-size: 7.5pt;
+        }
+
+        .leadership-feature {
+          margin: 2mm 0;
+          padding: 3mm;
+        }
+
+        .leadership-feature h3 {
+          font-size: 9pt;
+        }
+
+        .leadership-feature p {
+          font-size: 7.2pt;
+        }
+
+        .achievement-box {
+          margin-top: 2mm;
+          padding: 2mm 3mm;
+          font-size: 7.3pt;
+        }
+
+        .chip {
+          padding: 1mm 2mm;
+          font-size: 6.7pt;
+        }
+
+        .core-skills {
+          gap: 2mm;
+          margin-bottom: 3mm;
+        }
+
+        .core-skill {
+          min-height: 17mm;
+          padding: 2mm 3mm;
+          break-inside: avoid;
+        }
+
+        .core-skill-name {
+          font-size: 8pt;
+        }
+
+        .core-skill-description {
+          font-size: 6.5pt;
+        }
+
+        .skill-category {
+          margin-top: 3mm;
+          break-inside: avoid;
+        }
+
+        .skill-row {
+          min-height: 7mm;
+          padding: 1mm 2mm;
+        }
+
+        .skill-name,
+        .skill-level {
+          font-size: 7pt;
+        }
+
+        .side-column {
+          gap: 3mm;
+        }
+
+        .side-card {
+          padding: 3mm;
+          margin: 0;
+          break-inside: avoid;
+        }
+
+        .side-title {
+          font-size: 8.5pt;
+          margin-bottom: 2mm;
+        }
+
+        .side-card p {
+          font-size: 7pt;
+          line-height: 1.7;
+        }
+
+        .education-degree {
+          font-size: 8pt;
+        }
+
+        .education-school {
+          font-size: 7pt;
+        }
+
+        .competency {
+          font-size: 6.5pt;
+        }
+
+        .ai-card {
+          padding: 3mm;
+        }
+
+        .ai-card p {
+          font-size: 7pt;
+        }
+
+        .footer {
+          padding: 3mm 13mm;
+          font-size: 7pt;
+        }
+
+        .fa-block,
+        .en-block {
+          display: none !important;
+        }
+
+        body.fa .fa-block {
+          display: block !important;
+        }
+
+        body.en .en-block {
+          display: block !important;
+        }
+
+        body.fa .fa-inline {
+          display: inline !important;
+        }
+
+        body.en .en-inline {
+          display: inline !important;
+        }
+
+        a {
+          color: inherit !important;
+          text-decoration: none !important;
+        }
+
+        .experience,
+        .side-card,
+        .leadership-feature,
+        .achievement-box,
+        .ai-card,
+        .core-skill {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="fa">
+    <!-- ===================================================
+       CONTROL BAR
+  ==================================================== -->
+
+    <nav class="toolbar" aria-label="Resume controls">
+      <span class="toolbar-brand">MOHSEN RAHIMI / CV</span>
+
+      <button
+        class="tool-btn active"
+        id="faBtn"
+        type="button"
+        onclick="setLanguage('fa')"
+      >
+        فارسی
+      </button>
+
+      <button
+        class="tool-btn"
+        id="enBtn"
+        type="button"
+        onclick="setLanguage('en')"
+      >
+        English
+      </button>
+
+      <button
+        class="tool-btn"
+        id="editBtn"
+        type="button"
+        onclick="toggleEdit()"
+      >
+        <span class="fa-inline">ویرایش محتوا</span>
+        <span class="en-inline">Edit Content</span>
+      </button>
+
+      <button class="tool-btn primary" type="button" onclick="window.print()">
+        <span class="fa-inline">چاپ / ذخیره PDF</span>
+        <span class="en-inline">Print / Save PDF</span>
+      </button>
+    </nav>
+
+    <div class="editing-hint">
+      <span class="fa-inline"
+        >حالت ویرایش فعال است. پس از پایان ویرایش، می‌توانید از صفحه چاپ
+        بگیرید.</span
+      >
+      <span class="en-inline"
+        >Editing mode is active. Finish editing before printing your
+        resume.</span
+      >
+    </div>
+
+    <main class="resume" id="resume">
+      <!-- =================================================
+         HERO HEADER
+    ================================================== -->
+
+      <header class="hero">
+        <div class="hero-content">
+          <div class="fa-block">
+            <div class="hero-topline">Professional Resume</div>
+
+            <div class="hero-main">
+              <div>
+                <h1 class="hero-name">محسن رحمی</h1>
+                <div class="hero-role">
+                  مهندس نرم‌افزار
+                  <span class="separator">|</span>
+                  توسعه‌دهنده فول‌استک
+                </div>
+              </div>
+
+              <div class="hero-status">
+                <span class="status-dot"></span>
+                SOFTWARE ENGINEERING
+              </div>
+            </div>
+
+            <p class="hero-summary">
+              مهندس نرم‌افزار با تجربه در
+              <strong
+                >توسعه فول‌استک، تحلیل و طراحی سیستم، معماری نرم‌افزار و رهبری
+                تیم توسعه</strong
+              >. مشارکت در توسعه ۱۳ سامانه در مقیاس ملی در حوزه آموزش‌وپرورش،
+              همراه با تجربه مسئولیت‌های فنی و مدیریتی در چرخه کامل توسعه محصول؛
+              از تحلیل نیازمندی و طراحی فنی تا پیاده‌سازی، پشتیبانی و تحویل.
+              همچنین دارای سابقه اجرای بیش از ۳۰۰ پروژه نرم‌افزاری مستقل.
+            </p>
+
+            <div class="hero-keywords">
+              <span class="hero-keyword featured">Full-Stack Development</span>
+              <span class="hero-keyword featured">Team Leadership</span>
+              <span class="hero-keyword">System Analysis</span>
+              <span class="hero-keyword">Software Architecture</span>
+              <span class="hero-keyword">Database Design</span>
+              <span class="hero-keyword">Product Development</span>
+            </div>
+          </div>
+
+          <div class="en-block">
+            <div class="hero-topline">Professional Resume</div>
+
+            <div class="hero-main">
+              <div>
+                <h1 class="hero-name">Mohsen Rahimi</h1>
+                <div class="hero-role">
+                  Software Engineer
+                  <span class="separator">|</span>
+                  Full-Stack Developer
+                </div>
+              </div>
+
+              <div class="hero-status">
+                <span class="status-dot"></span>
+                SOFTWARE ENGINEERING
+              </div>
+            </div>
+
+            <p class="hero-summary">
+              Software Engineer experienced in
+              <strong
+                >Full-Stack Development, System Analysis, Software Architecture,
+                and Development Team Leadership</strong
+              >. Contributed to 13 nationwide software systems in the education
+              sector, with technical and leadership responsibilities across the
+              software development lifecycle — from requirements analysis and
+              technical design to implementation, support, and delivery. Also
+              completed more than 300 independent software projects.
+            </p>
+
+            <div class="hero-keywords">
+              <span class="hero-keyword featured">Full-Stack Development</span>
+              <span class="hero-keyword featured">Team Leadership</span>
+              <span class="hero-keyword">System Analysis</span>
+              <span class="hero-keyword">Software Architecture</span>
+              <span class="hero-keyword">Database Design</span>
+              <span class="hero-keyword">Product Development</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- =================================================
+         IMPACT / KEY FIGURES
+    ================================================== -->
+
+      <section class="impact-strip">
+        <div class="impact-item">
+          <div class="impact-icon">13</div>
+          <div class="impact-copy">
+            <strong>13</strong>
+            <span class="fa-inline">سامانه در مقیاس ملی</span>
+            <span class="en-inline">Nationwide Software Systems</span>
+          </div>
+        </div>
+
+        <div class="impact-item">
+          <div class="impact-icon">300+</div>
+          <div class="impact-copy">
+            <strong>300+</strong>
+            <span class="fa-inline">پروژه نرم‌افزاری مستقل</span>
+            <span class="en-inline">Independent Software Projects</span>
+          </div>
+        </div>
+
+        <div class="impact-item">
+          <div class="impact-icon">LEAD</div>
+          <div class="impact-copy">
+            <strong>Leadership</strong>
+            <span class="fa-inline">رهبری و هماهنگی تیم توسعه</span>
+            <span class="en-inline">Development Team Leadership</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
+         CONTACT
+    ================================================== -->
+
+      <section class="contact-bar" aria-label="Contact information">
+        <div class="contact-item">
+          <span class="contact-icon">☎</span>
+          <a href="tel:+989229812051">+98 922 981 2051</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">☎</span>
+          <a href="tel:+989337039971">+98 933 703 9971</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">✉</span>
+          <a href="mailto:imohsenrahmi@gmail.com">imohsenrahmi@gmail.com</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">GH</span>
+          <a
+            href="https://github.com/imohsenrahmi"
+            target="_blank"
+            rel="noopener noreferrer"
+            >github.com/imohsenrahmi</a
+          >
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-icon">⌖</span>
+          <span class="fa-inline">تهران، ایران</span>
+          <span class="en-inline">Tehran, Iran</span>
+        </div>
+      </section>
+
+      <!-- =================================================
+         MAIN CONTENT
+    ================================================== -->
+
+      <div class="content">
+        <div class="main-column">
+          <!-- PROFILE -->
+
+          <section class="section">
+            <div class="fa-block">
+              <h2 class="section-heading">
+                <span class="section-number">01</span>
+                خلاصه حرفه‌ای
+              </h2>
+
+              <div class="profile-card">
+                <p class="profile-text">
+                  دارای تجربه عملی در توسعه و نگهداری نرم‌افزارهای تحت وب، طراحی
+                  API، توسعه سمت کاربر و سرور، طراحی پایگاه داده و تحلیل سیستم.
+                  توانایی تبدیل نیازهای کسب‌وکار به راهکارهای فنی، طراحی ساختار
+                  نرم‌افزار، مستندسازی و هماهنگی فعالیت‌های تیم توسعه. آشنا با
+                  رویکردهای طراحی نرم‌افزار مقیاس‌پذیر و نگهداری‌پذیر، با تمرکز
+                  بر حل مسئله، کیفیت کد و تحویل مؤثر محصول.
+                </p>
+              </div>
+            </div>
+
+            <div class="en-block">
+              <h2 class="section-heading">
+                <span class="section-number">01</span>
+                Professional Summary
+              </h2>
+
+              <div class="profile-card">
+                <p class="profile-text">
+                  Experienced in developing and maintaining web-based software,
+                  designing APIs, building front-end and back-end components,
+                  database design, and system analysis. Skilled in translating
+                  business requirements into technical solutions, defining
+                  software structures, documenting systems, and coordinating
+                  development activities. Focused on problem-solving, code
+                  quality, scalable design, maintainability, and effective
+                  product delivery.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- EXPERIENCE -->
+
+          <section class="section">
+            <div class="fa-block">
+              <h2 class="section-heading">
+                <span class="section-number">02</span>
+                سوابق حرفه‌ای
+              </h2>
+
+              <div class="section-subtitle">
+                تجربه توسعه نرم‌افزار، تحلیل سیستم و هدایت فعالیت‌های فنی
+              </div>
+
+              <div class="experience-list">
+                <!-- RAYADARS -->
+
+                <article class="experience primary-experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">رایا درس | RayaDars</h3>
+                      <div class="job-title">
+                        توسعه‌دهنده فول‌استک
+                        <span class="separator">|</span>
+                        تحلیلگر سیستم
+                        <span class="separator">|</span>
+                        لید تیم توسعه
+                      </div>
+                    </div>
+
+                    <div class="date">۱۴۰۲ — اکنون</div>
+                  </div>
+
+                  <div class="leadership-feature">
+                    <div class="leadership-top">
+                      <span class="leadership-eyebrow">TEAM LEADERSHIP</span>
+                      <span class="leadership-mark">TECHNICAL LEADERSHIP</span>
+                    </div>
+
+                    <h3>رهبری و هماهنگی تیم توسعه نرم‌افزار</h3>
+
+                    <p>
+                      هدایت و هماهنگی فعالیت‌های تیم توسعه، پیگیری وظایف و
+                      پیشرفت فنی پروژه‌ها، مشارکت در تصمیم‌گیری‌های معماری و
+                      طراحی راهکارها، و همراهی اعضای تیم در مسیر توسعه،
+                      پیاده‌سازی و تحویل سامانه‌ها.
+                    </p>
+                  </div>
+
+                  <ul>
+                    <li>
+                      مشارکت در توسعه
+                      <strong
+                        >Full-Stack هر ۱۳ سامانه نرم‌افزاری در مقیاس ملی</strong
+                      >
+                      مرتبط با وزارت آموزش‌وپرورش.
+                    </li>
+
+                    <li>
+                      در ۲ سامانه تمرکز اصلی بر کدنویسی و توسعه نرم‌افزار؛ در ۱۱
+                      سامانه دیگر انجام مسئولیت‌های گسترده‌تر شامل تحلیل سیستم،
+                      طراحی فنی، توسعه، پشتیبانی و مستندسازی.
+                    </li>
+
+                    <li>
+                      توسعه و نگهداری بخش‌های Front-End و Back-End و طراحی و
+                      پیاده‌سازی APIهای موردنیاز.
+                    </li>
+
+                    <li>
+                      تحلیل نیازمندی‌های کسب‌وکار و کاربران و تبدیل آن‌ها به
+                      راهکارهای فنی قابل پیاده‌سازی.
+                    </li>
+
+                    <li>
+                      مشارکت در جلسات شناخت نیازمندی‌ها و تعامل فنی با کاربران،
+                      ذی‌نفعان و کارفرمایان.
+                    </li>
+
+                    <li>
+                      طراحی مدل داده، ساختار پایگاه داده، ERD و دیاگرام‌های
+                      موردنیاز تحلیل و طراحی سیستم.
+                    </li>
+
+                    <li>
+                      مشارکت در طراحی معماری فنی، ساختار نرم‌افزار و
+                      تصمیم‌گیری‌های مرتبط با توسعه.
+                    </li>
+
+                    <li>
+                      بررسی کد، رفع خطاهای فنی، توسعه قابلیت‌های جدید و بهبود
+                      کیفیت و نگهداری‌پذیری نرم‌افزار.
+                    </li>
+
+                    <li>
+                      تهیه مستندات فنی و مشارکت در تدوین اسناد و پیشنهادهای فنی
+                      (RFP).
+                    </li>
+
+                    <li>
+                      پشتیبانی فنی سامانه‌ها و پیگیری مسائل تا رفع مشکل و تحویل
+                      راهکار.
+                    </li>
+                  </ul>
+
+                  <div class="achievement-box">
+                    <span class="achievement-symbol">★</span>
+                    <div>
+                      <strong>دستاورد کلیدی:</strong>
+                      مشارکت در توسعه ۱۳ سامانه در مقیاس ملی، همراه با تجربه
+                      رهبری تیم توسعه و پذیرش مسئولیت‌های فنی در چرخه کامل تولید
+                      نرم‌افزار.
+                    </div>
+                  </div>
+
+                  <div class="tech-block">
+                    <div class="tech-label">TECHNOLOGIES USED</div>
+                    <div class="chips">
+                      <span class="chip primary">JavaScript</span>
+                      <span class="chip primary">React.js</span>
+                      <span class="chip primary">Next.js</span>
+                      <span class="chip primary">Node.js</span>
+                      <span class="chip">Express.js</span>
+                      <span class="chip">PostgreSQL</span>
+                      <span class="chip">MySQL</span>
+                      <span class="chip">REST API</span>
+                      <span class="chip">Git</span>
+                      <span class="chip">Docker</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- INDEPENDENT WORK -->
+
+                <article class="experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">توسعه‌دهنده نرم‌افزار مستقل</h3>
+                      <div class="job-title">
+                        Independent Software Developer
+                      </div>
+                    </div>
+                    <div class="date">۱۳۹۸ — ۱۴۰۰</div>
+                  </div>
+
+                  <ul>
+                    <li>
+                      طراحی و پیاده‌سازی بیش از
+                      <strong>۳۰۰ پروژه نرم‌افزاری</strong> در حوزه‌های مختلف.
+                    </li>
+                    <li>
+                      توسعه وب‌سایت‌ها، اپلیکیشن‌ها، ابزارهای نرم‌افزاری و
+                      راهکارهای مبتنی بر پایگاه داده.
+                    </li>
+                    <li>
+                      تحلیل نیازمندی‌ها، طراحی ساختار فنی و پیاده‌سازی راهکار
+                      متناسب با نیاز پروژه.
+                    </li>
+                    <li>
+                      تعامل مستقیم با مشتریان، بررسی درخواست‌ها و تحویل
+                      پروژه‌های سفارشی.
+                    </li>
+                    <li>
+                      تجربه کار با پروژه‌هایی با سطوح پیچیدگی و نیازمندی‌های
+                      متنوع.
+                    </li>
+                  </ul>
+
+                  <div class="tech-block">
+                    <div class="tech-label">PROGRAMMING LANGUAGES</div>
+                    <div class="chips">
+                      <span class="chip">JavaScript</span>
+                      <span class="chip">Python</span>
+                      <span class="chip">PHP</span>
+                      <span class="chip">Java</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- HALYAB -->
+
+                <article class="experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">حل‌یاب | HalYab</h3>
+                      <div class="job-title">عضو تیم توسعه نرم‌افزار</div>
+                    </div>
+                    <div class="date">۱۳۹۹ — ۱۴۰۰</div>
+                  </div>
+
+                  <ul>
+                    <li>
+                      عضویت در تیم توسعه محصول نرم‌افزاری شامل اپلیکیشن موبایل و
+                      وب‌اپلیکیشن.
+                    </li>
+                    <li>
+                      مشارکت در توسعه Front-End و Back-End و پیاده‌سازی APIها.
+                    </li>
+                    <li>
+                      طراحی و پیاده‌سازی ساختار پایگاه داده و ارتباط میان اجزای
+                      نرم‌افزار.
+                    </li>
+                    <li>
+                      همکاری با اعضای تیم در توسعه و تکمیل محصول تا انتشار و
+                      استفاده کاربران واقعی.
+                    </li>
+                  </ul>
+
+                  <div class="achievement-box">
+                    <span class="achievement-symbol">★</span>
+                    <div>
+                      <strong>دستاورد تیمی:</strong>
+                      محصول حل‌یاب به‌عنوان اثر برگزیده در جشنواره وب و موبایل
+                      کشور انتخاب شد.
+                    </div>
+                  </div>
+
+                  <div class="tech-block">
+                    <div class="tech-label">TECHNOLOGIES</div>
+                    <div class="chips">
+                      <span class="chip">Next.js</span>
+                      <span class="chip">Node.js</span>
+                      <span class="chip">PostgreSQL</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- INTERNSHIP -->
+
+                <article class="experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">شرکت دانش‌بنیان کیو</h3>
+                      <div class="job-title">کارآموز توسعه نرم‌افزار</div>
+                    </div>
+                    <div class="date">۱۳۹۷ — ۱۳۹۸</div>
+                  </div>
+
+                  <ul>
+                    <li>
+                      آشنایی عملی با محیط حرفه‌ای توسعه نرم‌افزار و فرآیندهای
+                      اجرای پروژه‌های نرم‌افزاری.
+                    </li>
+                    <li>
+                      کسب تجربه در فضای کاری تیمی و فرآیندهای توسعه محصول.
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+
+            <!-- ENGLISH EXPERIENCE -->
+
+            <div class="en-block">
+              <h2 class="section-heading">
+                <span class="section-number">02</span>
+                Professional Experience
+              </h2>
+
+              <div class="section-subtitle">
+                Software development, system analysis, and technical team
+                leadership
+              </div>
+
+              <div class="experience-list">
+                <article class="experience primary-experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">RayaDars</h3>
+                      <div class="job-title">
+                        Full-Stack Developer
+                        <span class="separator">|</span>
+                        System Analyst
+                        <span class="separator">|</span>
+                        Development Team Lead
+                      </div>
+                    </div>
+                    <div class="date">2023 — Present</div>
+                  </div>
+
+                  <div class="leadership-feature">
+                    <div class="leadership-top">
+                      <span class="leadership-eyebrow">TEAM LEADERSHIP</span>
+                      <span class="leadership-mark">TECHNICAL LEADERSHIP</span>
+                    </div>
+
+                    <h3>Development Team Leadership</h3>
+
+                    <p>
+                      Led and coordinated development team activities, followed
+                      up on technical tasks and project progress, contributed to
+                      architecture and technical design decisions, and supported
+                      team members throughout development, implementation, and
+                      delivery.
+                    </p>
+                  </div>
+
+                  <ul>
+                    <li>
+                      Contributed to
+                      <strong
+                        >Full-Stack development across all 13 nationwide
+                        software systems</strong
+                      >
+                      related to Iran's Ministry of Education.
+                    </li>
+
+                    <li>
+                      Focused primarily on coding and implementation in 2
+                      systems; handled broader responsibilities across the other
+                      11, including system analysis, technical design,
+                      development, support, and documentation.
+                    </li>
+
+                    <li>
+                      Developed and maintained front-end and back-end components
+                      and implemented required APIs.
+                    </li>
+
+                    <li>
+                      Analyzed business and user requirements and translated
+                      them into practical technical solutions.
+                    </li>
+
+                    <li>
+                      Participated in requirement-gathering meetings and
+                      maintained technical communication with users,
+                      stakeholders, and clients.
+                    </li>
+
+                    <li>
+                      Designed data models, database structures, ERDs, and
+                      system diagrams.
+                    </li>
+
+                    <li>
+                      Contributed to software architecture, technical structure,
+                      and development decisions.
+                    </li>
+
+                    <li>
+                      Reviewed code, troubleshot technical issues, implemented
+                      new features, and improved software quality and
+                      maintainability.
+                    </li>
+
+                    <li>
+                      Prepared technical documentation and contributed to
+                      technical proposals and RFPs.
+                    </li>
+
+                    <li>
+                      Provided technical support and followed issues through
+                      resolution and delivery.
+                    </li>
+                  </ul>
+
+                  <div class="achievement-box">
+                    <span class="achievement-symbol">★</span>
+                    <div>
+                      <strong>Key Contribution:</strong>
+                      Contributed to 13 nationwide systems while taking on
+                      development team leadership and technical responsibilities
+                      throughout the software development lifecycle.
+                    </div>
+                  </div>
+
+                  <div class="tech-block">
+                    <div class="tech-label">TECHNOLOGIES USED</div>
+                    <div class="chips">
+                      <span class="chip primary">JavaScript</span>
+                      <span class="chip primary">React.js</span>
+                      <span class="chip primary">Next.js</span>
+                      <span class="chip primary">Node.js</span>
+                      <span class="chip">Express.js</span>
+                      <span class="chip">PostgreSQL</span>
+                      <span class="chip">MySQL</span>
+                      <span class="chip">REST API</span>
+                      <span class="chip">Git</span>
+                      <span class="chip">Docker</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">
+                        Independent Software Developer
+                      </h3>
+                      <div class="job-title">
+                        Independent / Freelance Software Development
+                      </div>
+                    </div>
+                    <div class="date">2019 — 2021</div>
+                  </div>
+
+                  <ul>
+                    <li>
+                      Designed and delivered more than
+                      <strong>300 independent software projects</strong> across
+                      different domains.
+                    </li>
+                    <li>
+                      Developed websites, applications, software tools, and
+                      database-driven solutions.
+                    </li>
+                    <li>
+                      Analyzed requirements, designed technical structures, and
+                      implemented project-specific solutions.
+                    </li>
+                    <li>
+                      Worked directly with clients to understand needs and
+                      deliver customized software.
+                    </li>
+                    <li>
+                      Handled projects with varying requirements and levels of
+                      complexity.
+                    </li>
+                  </ul>
+
+                  <div class="tech-block">
+                    <div class="tech-label">PROGRAMMING LANGUAGES</div>
+                    <div class="chips">
+                      <span class="chip">JavaScript</span>
+                      <span class="chip">Python</span>
+                      <span class="chip">PHP</span>
+                      <span class="chip">Java</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">HalYab</h3>
+                      <div class="job-title">
+                        Software Developer | Development Team Member
+                      </div>
+                    </div>
+                    <div class="date">2020 — 2021</div>
+                  </div>
+
+                  <ul>
+                    <li>
+                      Worked as a member of the development team on a product
+                      consisting of a mobile application and a web application.
+                    </li>
+                    <li>
+                      Contributed to front-end and back-end development and API
+                      implementation.
+                    </li>
+                    <li>
+                      Designed and implemented database structures and
+                      application integrations.
+                    </li>
+                    <li>
+                      Collaborated with the team through product release and
+                      real-user adoption.
+                    </li>
+                  </ul>
+
+                  <div class="achievement-box">
+                    <span class="achievement-symbol">★</span>
+                    <div>
+                      <strong>Team Achievement:</strong>
+                      HalYab was selected as a featured project at Iran's Web
+                      and Mobile Festival.
+                    </div>
+                  </div>
+
+                  <div class="tech-block">
+                    <div class="tech-label">TECHNOLOGIES</div>
+                    <div class="chips">
+                      <span class="chip">Next.js</span>
+                      <span class="chip">Node.js</span>
+                      <span class="chip">PostgreSQL</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="experience">
+                  <div class="experience-header">
+                    <div>
+                      <h3 class="company-name">Q Knowledge-Based Company</h3>
+                      <div class="job-title">Software Development Intern</div>
+                    </div>
+                    <div class="date">2018 — 2019</div>
+                  </div>
+
+                  <ul>
+                    <li>
+                      Gained practical exposure to professional software
+                      development environments and project workflows.
+                    </li>
+                    <li>
+                      Built familiarity with collaborative development and
+                      software delivery processes.
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- SKILLS -->
+
+          <section class="section">
+            <div class="fa-block">
+              <h2 class="section-heading">
+                <span class="section-number">03</span>
+                مهارت‌ها و توانمندی‌های تخصصی
+              </h2>
+
+              <p class="skills-intro">مهارت‌های کلیدی و سطح تسلط خوداظهاری</p>
+
+              <div class="core-skills">
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">JavaScript</span>
+                    <span class="level-badge">پیشرفته</span>
+                  </div>
+                  <div class="core-skill-description">
+                    زبان اصلی توسعه و پیاده‌سازی نرم‌افزار
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">React.js</span>
+                    <span class="level-badge">پیشرفته</span>
+                  </div>
+                  <div class="core-skill-description">
+                    توسعه رابط کاربری و برنامه‌های وب
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">PostgreSQL</span>
+                    <span class="level-badge">پیشرفته</span>
+                  </div>
+                  <div class="core-skill-description">
+                    طراحی و کار با پایگاه داده رابطه‌ای
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">Software Architecture</span>
+                    <span class="level-badge">پیشرفته</span>
+                  </div>
+                  <div class="core-skill-description">
+                    معماری و ساختاردهی نرم‌افزار
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">System Analysis</span>
+                    <span class="level-badge">پیشرفته</span>
+                  </div>
+                  <div class="core-skill-description">
+                    تحلیل نیازمندی و طراحی راهکار فنی
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">Database Design</span>
+                    <span class="level-badge">پیشرفته</span>
+                  </div>
+                  <div class="core-skill-description">
+                    مدل‌سازی داده و طراحی ساختار پایگاه داده
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">برنامه‌نویسی و توسعه وب</div>
+
+                <div class="skill-list">
+                  <div class="skill-row">
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">React.js</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Next.js</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Node.js</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Express.js</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">HTML5</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">CSS3</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  پایگاه داده، API و ابزارها
+                </div>
+
+                <div class="skill-list">
+                  <div class="skill-row">
+                    <span class="skill-name">PostgreSQL</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">MySQL</span>
+                    <span class="skill-level familiar">آشنایی</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">SQL</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">REST API</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Git</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Docker</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">تحلیل، طراحی و مستندسازی</div>
+
+                <div class="skill-list">
+                  <div class="skill-row">
+                    <span>معماری نرم‌افزار</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>تحلیل سیستم</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>طراحی پایگاه داده</span>
+                    <span class="skill-level">پیشرفته</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>مستندسازی فنی</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>تهیه RFP</span>
+                    <span class="skill-level intermediate">متوسط</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  فریم‌ورک‌ها و ابزارهای رابط کاربری
+                </div>
+                <div class="chips">
+                  <span class="chip">Tailwind CSS</span>
+                  <span class="chip">Bootstrap</span>
+                  <span class="chip">Material UI</span>
+                  <span class="chip">Ant Design</span>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  سایر زبان‌های برنامه‌نویسی
+                </div>
+                <div class="chips">
+                  <span class="chip">Python</span>
+                  <span class="chip">PHP</span>
+                  <span class="chip">Java</span>
+                </div>
+                <p class="side-note" style="margin-top: 7px">
+                  تجربه استفاده در پروژه‌های نرم‌افزاری.
+                </p>
+              </div>
+            </div>
+
+            <!-- ENGLISH SKILLS -->
+
+            <div class="en-block">
+              <h2 class="section-heading">
+                <span class="section-number">03</span>
+                Technical Skills & Expertise
+              </h2>
+
+              <p class="skills-intro">
+                Key competencies and self-assessed proficiency levels
+              </p>
+
+              <div class="core-skills">
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">JavaScript</span>
+                    <span class="level-badge">Advanced</span>
+                  </div>
+                  <div class="core-skill-description">
+                    Primary language for software development
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">React.js</span>
+                    <span class="level-badge">Advanced</span>
+                  </div>
+                  <div class="core-skill-description">
+                    User interfaces and web applications
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">PostgreSQL</span>
+                    <span class="level-badge">Advanced</span>
+                  </div>
+                  <div class="core-skill-description">
+                    Relational database design and development
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">Software Architecture</span>
+                    <span class="level-badge">Advanced</span>
+                  </div>
+                  <div class="core-skill-description">
+                    Software architecture and system structure
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">System Analysis</span>
+                    <span class="level-badge">Advanced</span>
+                  </div>
+                  <div class="core-skill-description">
+                    Requirements analysis and technical solutions
+                  </div>
+                </div>
+
+                <div class="core-skill">
+                  <div class="core-skill-top">
+                    <span class="core-skill-name">Database Design</span>
+                    <span class="level-badge">Advanced</span>
+                  </div>
+                  <div class="core-skill-description">
+                    Data modeling and database structures
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  Programming & Web Development
+                </div>
+                <div class="skill-list">
+                  <div class="skill-row">
+                    <span class="skill-name">JavaScript</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">React.js</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Next.js</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Node.js</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Express.js</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">HTML5</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">CSS3</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">Database, APIs & Tools</div>
+                <div class="skill-list">
+                  <div class="skill-row">
+                    <span class="skill-name">PostgreSQL</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">MySQL</span
+                    ><span class="skill-level familiar">Familiar</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">SQL</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">REST API</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Git</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-name">Docker</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  System Analysis, Design & Documentation
+                </div>
+                <div class="skill-list">
+                  <div class="skill-row">
+                    <span>Software Architecture</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>System Analysis</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>Database Design</span
+                    ><span class="skill-level">Advanced</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>Technical Documentation</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                  <div class="skill-row">
+                    <span>RFP Preparation</span
+                    ><span class="skill-level intermediate">Intermediate</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  UI Frameworks & Libraries
+                </div>
+                <div class="chips">
+                  <span class="chip">Tailwind CSS</span>
+                  <span class="chip">Bootstrap</span>
+                  <span class="chip">Material UI</span>
+                  <span class="chip">Ant Design</span>
+                </div>
+              </div>
+
+              <div class="skill-category">
+                <div class="skill-category-title">
+                  Additional Programming Languages
+                </div>
+                <div class="chips">
+                  <span class="chip">Python</span>
+                  <span class="chip">PHP</span>
+                  <span class="chip">Java</span>
+                </div>
+                <p class="side-note" style="margin-top: 7px">
+                  Project-based experience.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- AI DEVELOPMENT -->
+
+          <section class="section">
+            <div class="fa-block">
+              <h2 class="section-heading">
+                <span class="section-number">04</span>
+                توسعه نرم‌افزار با کمک هوش مصنوعی
+              </h2>
+
+              <div class="ai-card">
+                <div class="ai-card-heading">
+                  <div class="ai-icon">AI</div>
+                  <h3>AI-Assisted Software Development</h3>
+                </div>
+
+                <p>
+                  استفاده هدفمند از ابزارهای هوش مصنوعی در فرآیند تحلیل، طراحی،
+                  توسعه و بهبود نرم‌افزار؛ با تمرکز بر افزایش بهره‌وری توسعه، حل
+                  مسائل پیچیده و تسریع تبدیل ایده به محصول.
+                </p>
+
+                <div class="ai-subtitle">ابزارهای مورد استفاده</div>
+                <div class="chips">
+                  <span class="chip primary">ChatGPT</span>
+                  <span class="chip primary">Claude</span>
+                  <span class="chip primary">Cursor</span>
+                  <span class="chip primary">Gemini</span>
+                </div>
+
+                <div class="ai-subtitle">حوزه‌های کاربرد</div>
+                <div class="chips">
+                  <span class="chip">AI-Assisted Coding</span>
+                  <span class="chip">Vibe Coding — Intermediate</span>
+                  <span class="chip">Debugging</span>
+                  <span class="chip">Software Architecture</span>
+                  <span class="chip">Requirement Analysis</span>
+                  <span class="chip">MVP Development</span>
+                  <span class="chip">Technical Documentation</span>
+                  <span class="chip">Code Quality & Testing</span>
+                  <span class="chip">UI Design</span>
+                </div>
+
+                <p style="margin-top: 11px">
+                  تجربه آزمایش و پیاده‌سازی قابلیت‌های مبتنی بر APIهای هوش
+                  مصنوعی در پروژه‌های شخصی و آزمایشی.
+                </p>
+              </div>
+            </div>
+
+            <div class="en-block">
+              <h2 class="section-heading">
+                <span class="section-number">04</span>
+                AI-Assisted Software Development
+              </h2>
+
+              <div class="ai-card">
+                <div class="ai-card-heading">
+                  <div class="ai-icon">AI</div>
+                  <h3>Practical AI Tooling in Software Engineering</h3>
+                </div>
+
+                <p>
+                  Practical use of AI tools throughout software analysis,
+                  design, development, and improvement, with a focus on
+                  developer productivity, complex problem-solving, and
+                  accelerating the transformation of ideas into working
+                  products.
+                </p>
+
+                <div class="ai-subtitle">Tools</div>
+                <div class="chips">
+                  <span class="chip primary">ChatGPT</span>
+                  <span class="chip primary">Claude</span>
+                  <span class="chip primary">Cursor</span>
+                  <span class="chip primary">Gemini</span>
+                </div>
+
+                <div class="ai-subtitle">Application Areas</div>
+                <div class="chips">
+                  <span class="chip">AI-Assisted Coding</span>
+                  <span class="chip">Vibe Coding — Intermediate</span>
+                  <span class="chip">Debugging</span>
+                  <span class="chip">Software Architecture</span>
+                  <span class="chip">Requirement Analysis</span>
+                  <span class="chip">MVP Development</span>
+                  <span class="chip">Technical Documentation</span>
+                  <span class="chip">Code Quality & Testing</span>
+                  <span class="chip">UI Design</span>
+                </div>
+
+                <p style="margin-top: 11px">
+                  Experimented with integrating AI APIs into personal and
+                  experimental software projects.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- =================================================
+           SIDEBAR
+      ================================================== -->
+
+        <aside class="side-column">
+          <!-- EDUCATION -->
+
+          <section class="side-card">
+            <div class="fa-block">
+              <h3 class="side-title">تحصیلات</h3>
+              <div class="education-degree">کارشناسی مهندسی نرم‌افزار</div>
+              <div class="education-school">دانشگاه دولتی لرستان</div>
+              <span class="education-date">۱۳۹۶ — ۱۴۰۰</span>
+            </div>
+
+            <div class="en-block">
+              <h3 class="side-title">Education</h3>
+              <div class="education-degree">B.Sc. in Software Engineering</div>
+              <div class="education-school">Lorestan State University</div>
+              <span class="education-date">2017 — 2021</span>
+            </div>
+          </section>
+
+          <!-- LEADERSHIP / CORE COMPETENCIES -->
+
+          <section class="side-card accent">
+            <div class="fa-block">
+              <h3 class="side-title">توانمندی‌های کلیدی</h3>
+              <div class="competency-list">
+                <span class="competency strong">Team Leadership</span>
+                <span class="competency strong">Full-Stack Development</span>
+                <span class="competency strong">System Analysis</span>
+                <span class="competency">Technical Planning</span>
+                <span class="competency">Software Architecture</span>
+                <span class="competency">Database Design</span>
+                <span class="competency">API Development</span>
+                <span class="competency">Problem Solving</span>
+                <span class="competency">Product Development</span>
+                <span class="competency">Technical Documentation</span>
+              </div>
+            </div>
+
+            <div class="en-block">
+              <h3 class="side-title">Core Competencies</h3>
+              <div class="competency-list">
+                <span class="competency strong">Team Leadership</span>
+                <span class="competency strong">Full-Stack Development</span>
+                <span class="competency strong">System Analysis</span>
+                <span class="competency">Technical Planning</span>
+                <span class="competency">Software Architecture</span>
+                <span class="competency">Database Design</span>
+                <span class="competency">API Development</span>
+                <span class="competency">Problem Solving</span>
+                <span class="competency">Product Development</span>
+                <span class="competency">Technical Documentation</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- LANGUAGES -->
+
+          <section class="side-card dark">
+            <div class="fa-block">
+              <h3 class="side-title">زبان‌ها</h3>
+
+              <div class="language-row">
+                <span>فارسی</span>
+                <span>زبان مادری</span>
+              </div>
+
+              <div class="language-row">
+                <span>انگلیسی</span>
+                <span>Upper-Intermediate</span>
+              </div>
+            </div>
+
+            <div class="en-block">
+              <h3 class="side-title">Languages</h3>
+
+              <div class="language-row">
+                <span>Persian</span>
+                <span>Native</span>
+              </div>
+
+              <div class="language-row">
+                <span>English</span>
+                <span>Upper-Intermediate</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- GITHUB -->
+
+          <section class="side-card">
+            <div class="fa-block">
+              <h3 class="side-title">نمونه‌کارها و گیت‌هاب</h3>
+              <p>
+                نمونه‌کارهای عمومی در گیت‌هاب قابل مشاهده هستند. کد پروژه‌های
+                رایا‌درس به دلیل ملاحظات امنیتی و محرمانگی سازمانی در مخزن عمومی
+                منتشر نشده است.
+              </p>
+
+              <a
+                class="github-link"
+                href="https://github.com/imohsenrahmi"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GH</span>
+                github.com/imohsenrahmi
+              </a>
+            </div>
+
+            <div class="en-block">
+              <h3 class="side-title">Portfolio & GitHub</h3>
+              <p>
+                Public work is available on GitHub. RayaDars project source code
+                is not publicly available due to organizational security and
+                confidentiality requirements.
+              </p>
+
+              <a
+                class="github-link"
+                href="https://github.com/imohsenrahmi"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GH</span>
+                github.com/imohsenrahmi
+              </a>
+            </div>
+          </section>
+
+          <!-- PROFESSIONAL APPROACH -->
+
+          <section class="side-card dark">
+            <div class="fa-block">
+              <h3 class="side-title">رویکرد حرفه‌ای</h3>
+              <p>
+                حل مسئله، مسئولیت‌پذیری فنی، همکاری و رهبری تیم، توجه به کیفیت
+                کد و طراحی راهکارهای قابل توسعه و نگهداری.
+              </p>
+            </div>
+
+            <div class="en-block">
+              <h3 class="side-title">Professional Approach</h3>
+              <p>
+                Problem-solving, technical ownership, team collaboration and
+                leadership, code quality, and building maintainable and scalable
+                solutions.
+              </p>
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <!-- =================================================
+         FOOTER
+    ================================================== -->
+
+      <footer class="footer">
+        <div class="fa-block">
+          <strong>محسن رحمی</strong>
+          <span> — رزومه حرفه‌ای مهندسی نرم‌افزار</span>
+        </div>
+
+        <div class="en-block">
+          <strong>Mohsen Rahimi</strong>
+          <span> — Software Engineering Resume</span>
+        </div>
+
+        <div class="footer-mark">SOFTWARE ENGINEERING</div>
+
+        <div>© <span id="year">2026</span></div>
+      </footer>
+    </main>
+
+    <!-- ===================================================
+       JAVASCRIPT
+  ==================================================== -->
+
+    <script>
+      "use strict";
+
+      function setLanguage(language) {
+        const isEnglish = language === "en";
+
+        document.body.classList.toggle("en", isEnglish);
+        document.body.classList.toggle("fa", !isEnglish);
+
+        document.documentElement.lang = isEnglish ? "en" : "fa";
+        document.documentElement.dir = isEnglish ? "ltr" : "rtl";
+
+        document.getElementById("faBtn").classList.toggle("active", !isEnglish);
+        document.getElementById("enBtn").classList.toggle("active", isEnglish);
+
+        updateEditButton();
+
+        document.title = isEnglish
+          ? "Mohsen Rahimi | Software Engineer"
+          : "محسن رحمی | مهندس نرم‌افزار";
+      }
+
+      let editMode = false;
+
+      function toggleEdit() {
+        editMode = !editMode;
+
+        const resume = document.getElementById("resume");
+
+        resume.contentEditable = editMode ? "true" : "false";
+
+        document.body.classList.toggle("editing", editMode);
+
+        updateEditButton();
+      }
+
+      function updateEditButton() {
+        const button = document.getElementById("editBtn");
+        const isEnglish = document.body.classList.contains("en");
+
+        button.classList.toggle("active", editMode);
+
+        if (editMode) {
+          button.textContent = isEnglish ? "Finish Editing" : "پایان ویرایش";
+        } else {
+          button.textContent = isEnglish ? "Edit Content" : "ویرایش محتوا";
+        }
+      }
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
