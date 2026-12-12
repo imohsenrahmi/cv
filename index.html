@@ -6,9 +6,12 @@
     <meta name="theme-color" content="#101a2b" />
     <meta
       name="description"
-      content="رزومه حرفه‌ای محسن رحمی، مهندس نرم‌افزار، توسعه‌دهنده فول‌استک، تحلیلگر سیستم و لید تیم توسعه"
+      content="رزومه محسن رحمی؛ مهندس نرم‌افزار، توسعه‌دهنده فول‌استک و تحلیلگر سیستم با تجربه توسعه سامانه‌های سازمانی، رهبری تیم و طراحی محصولات وب."
     />
-    <title>محسن رحمی | Software Engineer</title>
+    <title>محسن رحمی | مهندس نرم‌افزار و توسعه‌دهنده فول‌استک</title>
+    <meta property="og:title" content="Mohsen Rahimi | Software Engineer & Full-Stack Developer" />
+    <meta property="og:description" content="Professional profile, experience, technical skills, and selected software projects." />
+    <meta name="color-scheme" content="light" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1851,6 +1854,467 @@
           break-inside: avoid;
         }
       }
+
+
+      /* =====================================================
+       PROFESSIONAL FINISH & SELECTED PROJECTS
+       ===================================================== */
+      :root {
+        --teal-700: #087c72;
+        --teal-600: #0a9b8d;
+        --teal-500: #27c0ad;
+        --canvas: #edf2f6;
+        --line: #e4ebf1;
+        --shadow: 0 28px 80px rgba(17, 31, 49, 0.11), 0 4px 16px rgba(17, 31, 49, 0.045);
+      }
+
+      body {
+        background:
+          radial-gradient(circle at 8% 5%, rgba(24, 182, 164, 0.08), transparent 25%),
+          radial-gradient(circle at 94% 28%, rgba(55, 103, 151, 0.07), transparent 24%),
+          var(--canvas);
+        font-size: 13.2px;
+      }
+
+      .resume {
+        border: 1px solid rgba(21, 40, 62, 0.07);
+        border-radius: 24px;
+        box-shadow: var(--shadow);
+      }
+
+      .hero {
+        padding-top: 54px;
+        padding-bottom: 41px;
+        background:
+          radial-gradient(circle at 86% 14%, rgba(39, 192, 173, 0.2), transparent 28%),
+          radial-gradient(circle at 5% 100%, rgba(88, 132, 180, 0.2), transparent 38%),
+          linear-gradient(126deg, #0b1422 0%, #12253a 54%, #1a4053 100%);
+      }
+
+      .hero-name {
+        letter-spacing: -0.5px;
+      }
+
+      .hero-role {
+        color: #d3e0e9;
+        font-size: 15px;
+      }
+
+      .hero-summary {
+        max-width: 820px;
+        margin-top: 25px;
+        font-size: 13px;
+        line-height: 2.15;
+      }
+
+      .hero-keyword {
+        border-radius: 999px;
+        padding: 6px 12px;
+      }
+
+      .impact-item {
+        min-height: 84px;
+        background: linear-gradient(145deg, rgba(255,255,255,0.055), rgba(255,255,255,0.025));
+      }
+
+      .impact-icon {
+        border-radius: 12px;
+      }
+
+      .contact-bar {
+        background: linear-gradient(180deg, #fbfcfe, #f7f9fb);
+        gap: 12px 25px;
+      }
+
+      .contact-item {
+        font-size: 10.2px;
+      }
+
+      .contact-icon {
+        width: 27px;
+        height: 27px;
+        border-radius: 9px;
+      }
+
+      .content {
+        gap: 40px;
+        padding-top: 43px;
+        padding-bottom: 49px;
+      }
+
+      .section {
+        margin-bottom: 40px;
+      }
+
+      .section-heading {
+        margin-bottom: 21px;
+        font-size: 16.5px;
+      }
+
+      .section-number {
+        width: 29px;
+        height: 29px;
+        border-radius: 9px;
+      }
+
+      .profile-card {
+        padding: 19px 21px;
+        border-radius: 15px;
+        background: linear-gradient(120deg, #f5fbf9 0%, #ffffff 78%);
+      }
+
+      .profile-text {
+        color: #4c6075;
+        font-size: 12px;
+        line-height: 2.15;
+      }
+
+      .experience {
+        margin-bottom: 30px;
+      }
+
+      .company-name {
+        font-size: 15.5px;
+      }
+
+      .experience li {
+        margin-bottom: 6px;
+        font-size: 11px;
+        line-height: 2;
+      }
+
+      .leadership-feature {
+        border-radius: 15px;
+        box-shadow: 0 10px 24px rgba(16, 36, 58, 0.08);
+      }
+
+      .achievement-box {
+        border-radius: 11px;
+      }
+
+      .core-skill,
+      .side-card,
+      .ai-card {
+        border-radius: 14px;
+      }
+
+      .core-skill {
+        min-height: 88px;
+        padding: 14px;
+      }
+
+      .side-card {
+        padding: 18px;
+        box-shadow: 0 5px 16px rgba(20, 42, 64, 0.025);
+      }
+
+      .side-card.dark {
+        box-shadow: 0 12px 28px rgba(11, 20, 34, 0.1);
+      }
+
+      .footer {
+        background: linear-gradient(180deg, #fafbfd, #f5f8fa);
+      }
+
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .project-card {
+        min-width: 0;
+        overflow: hidden;
+        border: 1px solid #e3eaf0;
+        border-radius: 15px;
+        background: #fff;
+        box-shadow: 0 7px 19px rgba(22, 42, 62, 0.035);
+        transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-3px);
+        border-color: #c8e7e1;
+        box-shadow: 0 15px 32px rgba(22, 42, 62, 0.09);
+      }
+
+      .project-cover {
+        position: relative;
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 143px;
+        overflow: hidden;
+        padding: 14px 16px 13px;
+        color: #fff;
+        text-decoration: none;
+        direction: ltr;
+      }
+
+      .project-cover::before,
+      .project-cover::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        pointer-events: none;
+      }
+
+      .project-cover::before {
+        width: 185px;
+        height: 185px;
+        top: -105px;
+        right: -54px;
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 50%;
+        box-shadow: 0 0 0 18px rgba(255,255,255,0.035), 0 0 0 40px rgba(255,255,255,0.025);
+      }
+
+      .project-cover::after {
+        width: 115px;
+        height: 115px;
+        bottom: -78px;
+        left: 44%;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.12);
+        filter: blur(1px);
+      }
+
+      .cover-phone { background: linear-gradient(130deg, #17253d, #315c83); }
+      .cover-lanest { background: linear-gradient(130deg, #102d35, #168176); }
+      .cover-portfolio { background: linear-gradient(130deg, #1d2b42, #4a607d); }
+      .cover-mai { background: linear-gradient(130deg, #1b2041, #6558a8); }
+      .cover-react { background: linear-gradient(130deg, #17344e, #267b96); }
+      .cover-medu { background: linear-gradient(130deg, #163352, #397eb2); }
+      .cover-fitex { background: linear-gradient(130deg, #1c3a35, #628e68); }
+
+      .project-cover-top,
+      .project-cover-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .project-monogram {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 31px;
+        height: 29px;
+        padding: 0 7px;
+        border: 1px solid rgba(255,255,255,0.26);
+        border-radius: 9px;
+        background: rgba(255,255,255,0.12);
+        color: #fff;
+        font-family: var(--font-en);
+        font-size: 10px;
+        font-weight: 900;
+        letter-spacing: 0.2px;
+        backdrop-filter: blur(8px);
+      }
+
+      .project-kind,
+      .project-pretitle,
+      .project-cover-bottom {
+        color: rgba(255,255,255,0.74);
+        font-family: var(--font-en);
+        font-size: 7.5px;
+        font-weight: 800;
+        letter-spacing: 1.15px;
+      }
+
+      .project-cover-main {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-top: 11px;
+      }
+
+      .project-pretitle {
+        color: #a9e7df;
+        font-size: 7px;
+      }
+
+      .project-cover-main strong {
+        color: #fff;
+        font-family: var(--font-en);
+        font-size: clamp(20px, 2.2vw, 25px);
+        font-weight: 900;
+        letter-spacing: -0.9px;
+        line-height: 1.05;
+      }
+
+      .project-cover-bottom {
+        margin-top: 13px;
+        font-size: 6.7px;
+        letter-spacing: 1px;
+      }
+
+      .cover-line {
+        flex: 1;
+        height: 1px;
+        max-width: 60px;
+        background: rgba(255,255,255,0.38);
+      }
+
+      .project-card-content {
+        padding: 14px 15px 13px;
+      }
+
+      .project-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 7px;
+      }
+
+      .project-type {
+        color: var(--teal-700);
+        font-size: 9px;
+        font-weight: 800;
+      }
+
+      .project-number {
+        color: #a4afbb;
+        font-family: var(--font-en);
+        font-size: 9px;
+        font-weight: 900;
+        letter-spacing: 0.8px;
+      }
+
+      .project-card h3 {
+        margin: 0 0 6px;
+        color: var(--navy-900);
+        font-family: var(--font-en);
+        font-size: 13px;
+        font-weight: 900;
+        line-height: 1.45;
+        direction: ltr;
+        text-align: left;
+      }
+
+      .project-card p {
+        min-height: 57px;
+        margin: 0;
+        color: #65768a;
+        font-size: 9.5px;
+        line-height: 1.9;
+      }
+
+      body.en .project-card p {
+        font-family: var(--font-en);
+        font-size: 9px;
+        line-height: 1.75;
+        text-align: left;
+      }
+
+      .project-card-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+        padding-top: 10px;
+        border-top: 1px solid #edf1f4;
+      }
+
+      .project-tag {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 7px;
+        border: 1px solid #e3eaf0;
+        border-radius: 6px;
+        background: #f7f9fb;
+        color: #62758a;
+        font-family: var(--font-en);
+        font-size: 7px;
+        font-weight: 800;
+        letter-spacing: 0.3px;
+        direction: ltr;
+      }
+
+      .project-visit {
+        color: var(--teal-700);
+        font-size: 9px;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .project-disclaimer {
+        margin: 12px 0 0;
+        padding: 10px 12px;
+        border-right: 3px solid #d5b879;
+        border-radius: 8px;
+        background: #fbf8f0;
+        color: #7d7058;
+        font-size: 9px;
+        line-height: 1.8;
+      }
+
+      body.en .project-disclaimer {
+        border-right: 1px solid #eee5d3;
+        border-left: 3px solid #d5b879;
+        text-align: left;
+        font-family: var(--font-en);
+      }
+
+      .project-cover:focus-visible,
+      .project-visit:focus-visible,
+      .contact-item a:focus-visible,
+      .github-link:focus-visible {
+        outline: 3px solid rgba(10, 155, 141, 0.42);
+        outline-offset: 3px;
+        border-radius: 5px;
+      }
+
+      @media (max-width: 900px) {
+        .hero { padding-top: 43px; padding-bottom: 33px; }
+        .content { gap: 27px; padding-top: 34px; }
+        .project-grid { gap: 11px; }
+      }
+
+      @media (max-width: 680px) {
+        .resume { border-radius: 15px; }
+        .hero { padding-top: 32px; }
+        .content { gap: 8px; padding-top: 28px; }
+        .project-grid { grid-template-columns: 1fr; gap: 12px; }
+        .project-cover { min-height: 155px; }
+        .project-card p { min-height: 0; }
+        .project-card-content { padding: 14px 15px; }
+        .project-cover-main strong { font-size: 27px; }
+      }
+
+      @media (max-width: 430px) {
+        .hero-summary { text-align: right; }
+        body.en .hero-summary { text-align: left; }
+      }
+
+      @media print {
+        body { background: #fff !important; }
+        .resume { border-radius: 0; }
+        .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5mm; }
+        .project-card { border-radius: 2mm; box-shadow: none; break-inside: avoid; }
+        .project-cover { min-height: 23mm; padding: 2mm 3mm; }
+        .project-monogram { min-width: 7mm; height: 6mm; font-size: 6pt; }
+        .project-kind { font-size: 5pt; }
+        .project-cover-main { margin-top: 1mm; gap: 0.5mm; }
+        .project-cover-main strong { font-size: 14pt; }
+        .project-pretitle, .project-cover-bottom { font-size: 4.5pt; }
+        .project-card-content { padding: 2mm 2.5mm; }
+        .project-meta { margin-bottom: 1mm; }
+        .project-type, .project-number { font-size: 6pt; }
+        .project-card h3 { margin-bottom: 1mm; font-size: 8pt; }
+        .project-card p { min-height: 0; font-size: 6.2pt; line-height: 1.55; }
+        body.en .project-card p { font-size: 6pt; }
+        .project-card-footer { gap: 1mm; margin-top: 1.5mm; padding-top: 1.5mm; }
+        .project-tag { padding: 0.7mm 1.2mm; font-size: 4.8pt; }
+        .project-visit { font-size: 5.8pt; }
+        .project-disclaimer { margin-top: 2mm; padding: 1.5mm 2mm; font-size: 5.8pt; }
+      }
+
     </style>
   </head>
 
@@ -1924,6 +2388,8 @@
                   مهندس نرم‌افزار
                   <span class="separator">|</span>
                   توسعه‌دهنده فول‌استک
+                  <span class="separator">|</span>
+                  تحلیلگر سیستم
                 </div>
               </div>
 
@@ -1934,14 +2400,12 @@
             </div>
 
             <p class="hero-summary">
-              مهندس نرم‌افزار با تجربه در
-              <strong
-                >توسعه فول‌استک، تحلیل و طراحی سیستم، معماری نرم‌افزار و رهبری
-                تیم توسعه</strong
-              >. مشارکت در توسعه ۱۳ سامانه در مقیاس ملی در حوزه آموزش‌وپرورش،
-              همراه با تجربه مسئولیت‌های فنی و مدیریتی در چرخه کامل توسعه محصول؛
-              از تحلیل نیازمندی و طراحی فنی تا پیاده‌سازی، پشتیبانی و تحویل.
-              همچنین دارای سابقه اجرای بیش از ۳۰۰ پروژه نرم‌افزاری مستقل.
+              مهندس نرم‌افزار و توسعه‌دهنده فول‌استک با تمرکز بر
+              <strong>تحلیل سیستم، طراحی فنی و هدایت تیم توسعه</strong>. در تجربه
+              حرفه‌ای خود در رایا‌درس، در توسعه و نگهداری ۱۳ سامانه نرم‌افزاری در
+              مقیاس ملی مرتبط با حوزه آموزش‌وپرورش مشارکت داشته‌ام؛ از تحلیل
+              نیازمندی و طراحی داده و API تا پیاده‌سازی، پشتیبانی و مستندسازی.
+              همچنین سابقه انجام بیش از ۳۰۰ پروژه نرم‌افزاری مستقل را دارم.
             </p>
 
             <div class="hero-keywords">
@@ -1964,6 +2428,8 @@
                   Software Engineer
                   <span class="separator">|</span>
                   Full-Stack Developer
+                  <span class="separator">|</span>
+                  Systems Analyst
                 </div>
               </div>
 
@@ -1974,15 +2440,13 @@
             </div>
 
             <p class="hero-summary">
-              Software Engineer experienced in
-              <strong
-                >Full-Stack Development, System Analysis, Software Architecture,
-                and Development Team Leadership</strong
-              >. Contributed to 13 nationwide software systems in the education
-              sector, with technical and leadership responsibilities across the
-              software development lifecycle — from requirements analysis and
-              technical design to implementation, support, and delivery. Also
-              completed more than 300 independent software projects.
+              Software Engineer and Full-Stack Developer focused on
+              <strong>system analysis, technical design, and development team
+              leadership</strong>. At RayaDars, contributed to the development
+              and maintenance of 13 nationwide software systems in the education
+              sector — from requirements analysis and data/API design to
+              implementation, support, and documentation. Also delivered more
+              than 300 independent software projects.
             </p>
 
             <div class="hero-keywords">
@@ -2084,12 +2548,12 @@
 
               <div class="profile-card">
                 <p class="profile-text">
-                  دارای تجربه عملی در توسعه و نگهداری نرم‌افزارهای تحت وب، طراحی
-                  API، توسعه سمت کاربر و سرور، طراحی پایگاه داده و تحلیل سیستم.
-                  توانایی تبدیل نیازهای کسب‌وکار به راهکارهای فنی، طراحی ساختار
-                  نرم‌افزار، مستندسازی و هماهنگی فعالیت‌های تیم توسعه. آشنا با
-                  رویکردهای طراحی نرم‌افزار مقیاس‌پذیر و نگهداری‌پذیر، با تمرکز
-                  بر حل مسئله، کیفیت کد و تحویل مؤثر محصول.
+                  تجربه عملی در طراحی، توسعه و نگهداری محصولات وب در دو سوی
+                  کاربر و سرور؛ طراحی و یکپارچه‌سازی API، مدل‌سازی داده و تحلیل
+                  سیستم. توانمند در تبدیل نیازهای کسب‌وکار به مشخصات فنی قابل
+                  اجرا، مستندسازی تصمیم‌ها و هماهنگی فعالیت‌های تیم توسعه.
+                  رویکرد کاری من بر حل مسئله، کیفیت کد، قابلیت نگهداری و تحویل
+                  مرحله‌ای و مؤثر محصول متمرکز است.
                 </p>
               </div>
             </div>
@@ -2102,14 +2566,14 @@
 
               <div class="profile-card">
                 <p class="profile-text">
-                  Experienced in developing and maintaining web-based software,
-                  designing APIs, building front-end and back-end components,
-                  database design, and system analysis. Skilled in translating
-                  business requirements into technical solutions, defining
-                  software structures, documenting systems, and coordinating
-                  development activities. Focused on problem-solving, code
-                  quality, scalable design, maintainability, and effective
-                  product delivery.
+                  Experienced in designing, developing, and maintaining
+                  web-based products across front-end and back-end layers,
+                  including API design and integration, data modeling, and system
+                  analysis. Skilled at translating business needs into
+                  implementable technical requirements, documenting decisions,
+                  and coordinating development work. Focused on problem-solving,
+                  code quality, maintainability, and effective incremental
+                  delivery.
                 </p>
               </div>
             </div>
@@ -2165,10 +2629,8 @@
 
                   <ul>
                     <li>
-                      مشارکت در توسعه
-                      <strong
-                        >Full-Stack هر ۱۳ سامانه نرم‌افزاری در مقیاس ملی</strong
-                      >
+                      مشارکت در چرخه توسعه و نگهداری
+                      <strong>۱۳ سامانه نرم‌افزاری در مقیاس ملی</strong>
                       مرتبط با وزارت آموزش‌وپرورش.
                     </li>
 
@@ -2413,11 +2875,8 @@
 
                   <ul>
                     <li>
-                      Contributed to
-                      <strong
-                        >Full-Stack development across all 13 nationwide
-                        software systems</strong
-                      >
+                      Contributed to the development and maintenance of
+                      <strong>13 nationwide software systems</strong>
                       related to Iran's Ministry of Education.
                     </li>
 
@@ -2619,12 +3078,134 @@
             </div>
           </section>
 
+
+          <!-- SELECTED PROJECTS -->
+
+          <section class="section projects-section" id="selected-projects">
+            <h2 class="section-heading">
+              <span class="section-number">03</span>
+              <span class="fa-inline">نمونه‌کارهای منتخب</span>
+              <span class="en-inline">Selected Projects</span>
+            </h2>
+
+            <div class="section-subtitle">
+              <span class="fa-inline">منتخبی از محصولات وب، سامانه‌های تخصصی و بسترهای آموزشی؛ برای مشاهده نسخه زنده هر پروژه، آن را باز کنید.</span>
+              <span class="en-inline">A selection of web products, specialized platforms, and learning tools. Open any project to explore its live version.</span>
+            </div>
+
+            <div class="project-grid">
+              <article class="project-card">
+                <a class="project-cover cover-phone" href="https://phonestore-3gob.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Phone Store">
+                  <div class="project-cover-top"><span class="project-monogram">PS</span><span class="project-kind">DIGITAL COMMERCE</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">ONLINE STORE</span><strong>Phone<br />Store</strong></div>
+                  <div class="project-cover-bottom"><span>PRODUCTS</span><span class="cover-line"></span><span>SERVICES</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">فروشگاه دیجیتال</span><span class="en-inline">Digital Store</span></span><span class="project-number">01</span></div>
+                  <h3>Phone Store</h3>
+                  <p><span class="fa-inline">وب‌سایت فروشگاه و خدمات دیجیتال؛ با تمرکز بر معرفی و دسترسی آنلاین به محصولات و خدمات این حوزه.</span><span class="en-inline">A digital store and services website focused on presenting products and making digital offerings accessible online.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">E-Commerce</span><a class="project-visit" href="https://phonestore-3gob.onrender.com/" target="_blank" rel="noopener noreferrer"><span class="fa-inline">مشاهده وب‌سایت ↗</span><span class="en-inline">Visit Website ↗</span></a></div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <a class="project-cover cover-lanest" href="https://lanest.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Lanest">
+                  <div class="project-cover-top"><span class="project-monogram">LN</span><span class="project-kind">LAND & PROPERTY</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">INTEGRATED PLATFORM</span><strong>Lanest</strong></div>
+                  <div class="project-cover-bottom"><span>DATA</span><span class="cover-line"></span><span>PROPERTY</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">سامانه اراضی و املاک</span><span class="en-inline">Land & Property System</span></span><span class="project-number">02</span></div>
+                  <h3>Lanest</h3>
+                  <p><span class="fa-inline">سامانه‌ای تخصصی در حوزه اراضی و املاک با رویکرد یکپارچه برای ارائه اطلاعات و فرایندهای مرتبط با این حوزه.</span><span class="en-inline">A specialized platform in the land and property domain, organized around related information and workflows.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">Web Platform</span><a class="project-visit" href="https://lanest.onrender.com/" target="_blank" rel="noopener noreferrer"><span class="fa-inline">مشاهده سامانه ↗</span><span class="en-inline">Visit Platform ↗</span></a></div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <a class="project-cover cover-portfolio" href="https://portfolio-f8lg.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open developer portfolio">
+                  <div class="project-cover-top"><span class="project-monogram">MR</span><span class="project-kind">PERSONAL BRAND</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">DEVELOPER PROFILE</span><strong>Portfolio</strong></div>
+                  <div class="project-cover-bottom"><span>PROFILE</span><span class="cover-line"></span><span>WORK</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">پورتفولیوی شخصی</span><span class="en-inline">Personal Portfolio</span></span><span class="project-number">03</span></div>
+                  <h3>Developer Portfolio</h3>
+                  <p><span class="fa-inline">وب‌سایت معرفی حرفه‌ای برای نمایش مسیر کاری، مهارت‌های فنی و پروژه‌های توسعه نرم‌افزار.</span><span class="en-inline">A personal portfolio presenting a software professional's background, technical skills, and development work.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">Portfolio</span><a class="project-visit" href="https://portfolio-f8lg.onrender.com/" target="_blank" rel="noopener noreferrer"><span class="fa-inline">مشاهده وب‌سایت ↗</span><span class="en-inline">Visit Website ↗</span></a></div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <a class="project-cover cover-mai" href="https://imohsenrahmi.github.io/m_ai/" target="_blank" rel="noopener noreferrer" aria-label="Open M AI roadmap">
+                  <div class="project-cover-top"><span class="project-monogram">M·AI</span><span class="project-kind">AI ROADMAP</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">12-CHAPTER JOURNEY</span><strong>AI &amp; Agentic<br />Engineering</strong></div>
+                  <div class="project-cover-bottom"><span>LLM</span><span class="cover-line"></span><span>AGENTS</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">نقشه‌راه هوش مصنوعی</span><span class="en-inline">AI Learning Roadmap</span></span><span class="project-number">04</span></div>
+                  <h3>M_Ai</h3>
+                  <p><span class="fa-inline">نقشه‌راه آموزشی ۱۲ فصلی از مبانی هوش مصنوعی و مدل‌های زبانی تا Agentic AI، معماری RAG و استقرار در محیط Production.</span><span class="en-inline">A 12-chapter learning roadmap from AI and language-model foundations to Agentic AI, RAG architecture, and production deployment.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">AI / Learning</span><a class="project-visit" href="https://imohsenrahmi.github.io/m_ai/" target="_blank" rel="noopener noreferrer"><span class="fa-inline">شروع مسیر ↗</span><span class="en-inline">Explore Roadmap ↗</span></a></div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <a class="project-cover cover-react" href="https://imohsenrahmi.github.io/mr-react-interview-handbook/" target="_blank" rel="noopener noreferrer" aria-label="Open React interview handbook">
+                  <div class="project-cover-top"><span class="project-monogram">MR</span><span class="project-kind">DEVELOPER EDUCATION</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">REACT INTERVIEW GUIDE</span><strong>Learn. Practice.<br />Prepare.</strong></div>
+                  <div class="project-cover-bottom"><span>20 CHAPTERS</span><span class="cover-line"></span><span>400 Q&amp;A</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">کتابخانه آموزشی React</span><span class="en-inline">React Learning Library</span></span><span class="project-number">05</span></div>
+                  <h3>MR · React Interview Handbook</h3>
+                  <p><span class="fa-inline">کتابخانه مطالعه و آمادگی مصاحبه فرانت‌اند و React؛ شامل ۲۰ فصل آموزشی، ۱۳۶ نمونه‌کد موضوعی و بانک ۴۰۰ سؤال.</span><span class="en-inline">A React and front-end interview learning library with 20 chapters, 136 topic-based code examples, and a 400-question bank.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">Learning Platform</span><a class="project-visit" href="https://imohsenrahmi.github.io/mr-react-interview-handbook/" target="_blank" rel="noopener noreferrer"><span class="fa-inline">ورود به کتابخانه ↗</span><span class="en-inline">Open Handbook ↗</span></a></div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <a class="project-cover cover-medu" href="https://my.medu.ir/login.html?1" target="_blank" rel="noopener noreferrer" aria-label="Open My Medu public portal">
+                  <div class="project-cover-top"><span class="project-monogram">EDU</span><span class="project-kind">PUBLIC SERVICE</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">EDUCATION SERVICES</span><strong>My<br />Medu</strong></div>
+                  <div class="project-cover-bottom"><span>STUDENTS</span><span class="cover-line"></span><span>STAFF</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">مرجع عمومی آموزش‌وپرورش</span><span class="en-inline">Public Education Portal</span></span><span class="project-number">06</span></div>
+                  <h3>My Medu</h3>
+                  <p><span class="fa-inline">درگاه رسمی پنجره واحد خدمات الکترونیک وزارت آموزش‌وپرورش؛ به‌عنوان مرجع عمومی حوزه سامانه‌های آموزشی درج شده است.</span><span class="en-inline">The Ministry of Education's official unified electronic services portal, included here as a public reference for the education technology domain.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">Public Reference</span><a class="project-visit" href="https://my.medu.ir/login.html?1" target="_blank" rel="noopener noreferrer"><span class="fa-inline">مشاهده درگاه ↗</span><span class="en-inline">Open Portal ↗</span></a></div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <a class="project-cover cover-fitex" href="https://fitex.ir/" target="_blank" rel="noopener noreferrer" aria-label="Open Fitex online store">
+                  <div class="project-cover-top"><span class="project-monogram">FX</span><span class="project-kind">FITNESS E-COMMERCE</span></div>
+                  <div class="project-cover-main"><span class="project-pretitle">SPORTS &amp; WELLNESS</span><strong>FITEX</strong></div>
+                  <div class="project-cover-bottom"><span>FITNESS</span><span class="cover-line"></span><span>EQUIPMENT</span></div>
+                </a>
+                <div class="project-card-content">
+                  <div class="project-meta"><span class="project-type"><span class="fa-inline">فروشگاه تجهیزات ورزشی</span><span class="en-inline">Fitness Equipment Store</span></span><span class="project-number">07</span></div>
+                  <h3>Fitex</h3>
+                  <p><span class="fa-inline">فروشگاه آنلاین تجهیزات تناسب اندام، بدنسازی، یوگا، پیلاتس و کراس‌فیت با دسته‌بندی تخصصی محصولات ورزشی.</span><span class="en-inline">An online store for fitness, bodybuilding, yoga, Pilates, and CrossFit equipment, organized into specialized product categories.</span></p>
+                  <div class="project-card-footer"><span class="project-tag">Fitness Retail</span><a class="project-visit" href="https://fitex.ir/" target="_blank" rel="noopener noreferrer"><span class="fa-inline">مشاهده فروشگاه ↗</span><span class="en-inline">Visit Store ↗</span></a></div>
+                </div>
+              </article>
+            </div>
+
+            <p class="project-disclaimer">
+              <span class="fa-inline">یادداشت: لینک مای‌مدیو به‌عنوان مرجع عمومی سامانه‌های آموزش‌وپرورش درج شده است و به‌تنهایی به معنای ادعای مالکیت یا توسعه مستقل آن نیست.</span>
+              <span class="en-inline">Note: My Medu is included as a public reference to the education-services domain; its listing does not imply individual ownership or sole authorship.</span>
+            </p>
+          </section>
+
           <!-- SKILLS -->
+
 
           <section class="section">
             <div class="fa-block">
               <h2 class="section-heading">
-                <span class="section-number">03</span>
+                <span class="section-number">04</span>
                 مهارت‌ها و توانمندی‌های تخصصی
               </h2>
 
@@ -2798,27 +3379,13 @@
                   <span class="chip">Ant Design</span>
                 </div>
               </div>
-
-              <div class="skill-category">
-                <div class="skill-category-title">
-                  سایر زبان‌های برنامه‌نویسی
-                </div>
-                <div class="chips">
-                  <span class="chip">Python</span>
-                  <span class="chip">PHP</span>
-                  <span class="chip">Java</span>
-                </div>
-                <p class="side-note" style="margin-top: 7px">
-                  تجربه استفاده در پروژه‌های نرم‌افزاری.
-                </p>
-              </div>
             </div>
 
             <!-- ENGLISH SKILLS -->
 
             <div class="en-block">
               <h2 class="section-heading">
-                <span class="section-number">03</span>
+                <span class="section-number">04</span>
                 Technical Skills & Expertise
               </h2>
 
@@ -3015,7 +3582,7 @@
           <section class="section">
             <div class="fa-block">
               <h2 class="section-heading">
-                <span class="section-number">04</span>
+                <span class="section-number">05</span>
                 توسعه نرم‌افزار با کمک هوش مصنوعی
               </h2>
 
@@ -3061,7 +3628,7 @@
 
             <div class="en-block">
               <h2 class="section-heading">
-                <span class="section-number">04</span>
+                <span class="section-number">05</span>
                 AI-Assisted Software Development
               </h2>
 
@@ -3308,8 +3875,8 @@
         updateEditButton();
 
         document.title = isEnglish
-          ? "Mohsen Rahimi | Software Engineer"
-          : "محسن رحمی | مهندس نرم‌افزار";
+          ? "Mohsen Rahimi | Software Engineer & Full-Stack Developer"
+          : "محسن رحمی | مهندس نرم‌افزار و توسعه‌دهنده فول‌استک";
       }
 
       let editMode = false;
